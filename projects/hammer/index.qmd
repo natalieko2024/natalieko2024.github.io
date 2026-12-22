@@ -43,7 +43,7 @@ Key outcomes:
 
 # Introduction
 
-This hammer (HMC E4 Hammer) is the engineering "rite of passage" freshmen and sophomore engineers complete to make a custom metal and wood hammer. It involves using conventional manual machining equipment (as well as automated manufacturing equipment such as laser cutters), following technical drawings and process routers, and measuring everything to specification all in each student's own time.
+This hammer (HMC E4 Hammer) is the engineering "rite of passage" freshmen and sophomore engineers complete to make a custom metal and wood hammer. It involves using conventional manual machining equipment (as well as automated manufacturing equipment such as laser cutters), following technical drawings and process routers, and measuring everything to specification all in each student's own time. As I followed a process router for this project, this write-up might seem more methodical than my other posts.
 
 # Stand
 
@@ -51,9 +51,9 @@ The hammer stand is made of laser cut wood and 3D printed PLA.
 
 ## Laser Cutting
 
-First, the hammer stand template was loaded into the Retina Engrave software, with all lines set to vector. The speed and power of the laser were configured so the Full Spectrum PS48 laser cutter could fully cut through 0.125" birch plywood without risking burn marks or a possible fire. I added rasters (text and SVG drawings) to personalize my hammer stand.
+First, I loaded the hammer stand template into the Retina Engrave software, with all lines set to vector. I configured the speed and power of the laser so the Full Spectrum PS48 laser cutter could fully cut through 0.125" birch plywood without risking burn marks or a possible fire. I added rasters (text and SVG drawings) to personalize my hammer stand.
 
-A sheet of 0.125" birch plywood was laid down on the laser cutter bed. The cutting lens was focused to the sheet using the provided focusing tool and the bed movement buttons such that the end of the focusing tool was flush with the surface of the sheet. The "run perimeter" option was selected to ensure the design fit on the plywood sheet, and if not, the sheet was moved into a position that fully included the design area.
+I laid down a sheet of 0.125" birch plywood on the laser cutter bed. I focused the cutting lens to the sheet using the provided focusing tool and the bed movement buttons such that the end of the focusing tool was flush with the surface of the sheet. This would make sure the laser has a better chance of fully cutting through the sheet, and reduce any fire/burn risk. I selected the "run perimeter" option to ensure the design fit on the plywood sheet, and moved the sheet into a position that fully included the design area.
 
 Making sure the laser cutter lid was closed, I cut my design.
 
