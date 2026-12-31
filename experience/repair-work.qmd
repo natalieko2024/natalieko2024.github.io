@@ -33,7 +33,7 @@ Some of my projects in this role include:
   - This included safety guidelines, slicing & upload procedures, special slicing parameters etc.
   - Through this manual, I oversaw a transition from the native slicing and printing process in OrcaSlicer to the 3DPrinterOS Management Software
 - Troubleshooting the ProtoMAX Waterjet with multiple failure modes
-  - One servo driver fried (likely through a small amount of moisture getting through the servo housing, supported by the rubber gasket observed to be cracked post-teardown)
+  - One servo driver fried from overheating (and possibly moisture ingress): there were visible burn marks on the interior PCB, and the rubber gasket holding the two halves of the servo was observed to be cracked post-teardown
   - The mixing tube kept getting clogged, leading to water being sprayed in the opposite direction outside the waterjet housing
   - I aided in motor debugging and replacement, performing a full cleanup of the ProtoMAX interior, and contributed to a new ProtoMAX repair SOP
 - Writing a new user manual for the Brother PE800 embroidery machine

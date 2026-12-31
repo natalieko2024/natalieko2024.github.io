@@ -34,6 +34,5 @@ In my third semester, I started working as a Lab Improver in addition to the gru
   - Designed guides for choosing technical drawing structures
   - Wrote tutorials for creating exploded views and exploded view drawings
   - Developed rubrics to make industry expectations clear to students and provide guidance for Professor grading
-- Lectured about technical drawing best practices in classes of ~20 students
 
 All the material I authored is used by 60+ Engineering freshmen and sophomores every semester.
