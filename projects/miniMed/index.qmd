@@ -125,7 +125,7 @@ As shown in Figure 3 and Figure 4 above, the team successfully fabricated a prot
 
 ## Friction/slide Lock Mechanism for Compression Fixturing
 
-This design alternative consists of a spring-loaded bar with a slide-lock mechanism to secure the manually aligned substrate plate to the PCB (Figure 5). The goal of this design is to reduce wear components while locking the plates in a single, intuitive motion.
+I led the preliminary design of this design alternative before handing it off to 3 of my teammates. This design alternative consists of a spring-loaded bar with a slide-lock mechanism to secure the manually aligned substrate plate to the PCB (Figure 5). The goal of this design is to reduce wear components while locking the plates in a single, intuitive motion.
 
 ![Figure 5. CAD design of the wedge bracket and force bracket](images/sammy_side.png)
 
@@ -148,7 +148,7 @@ With this design, operators simply have to slide the wedge bracket to the locked
 
 ## Torsion Spring Clip Fixturing Mechanism
 
-This design alternative consists of a torsion-spring loaded clip to minimize the operator movement and force needed to raise and lower the clip (Figure 8). The components of the design include a torsion spring holder, the clamp/lever, four identical torsion springs, and two M6 screws. The torsion spring holder and clamp/lever include grooves for one side of the torsion spring legs to sit in. The groove depth is set so that there is enough clearance for the spring legs to sit flush within the channels at all times, accounting for the outer diameter of the torsion springs. The M6 screws serve as the axle of the system, so that the clamp/lever can rotate about the torsion spring outer diameter while still fixed to the spring holder. This design eliminates any components that can be dropped, lost, or mis-assembled, since none of the assembly is taken apart during operation.
+I led the work on this design alternative from start to finish. This design alternative consists of a torsion-spring loaded clip to minimize the operator movement and force needed to raise and lower the clip (Figure 8). The components of the design include a torsion spring holder, the clamp/lever, four identical torsion springs, and two M6 screws. The torsion spring holder and clamp/lever include grooves for one side of the torsion spring legs to sit in. The groove depth is set so that there is enough clearance for the spring legs to sit flush within the channels at all times, accounting for the outer diameter of the torsion springs. The M6 screws serve as the axle of the system, so that the clamp/lever can rotate about the torsion spring outer diameter while still fixed to the spring holder. This design eliminates any components that can be dropped, lost, or mis-assembled, since none of the assembly is taken apart during operation.
 
 ![Figure 8. SolidWorks CAD of clip fixture (excluding springs)](images/clippy_full.png)
 
