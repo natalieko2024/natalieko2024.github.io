@@ -1,0 +1,364 @@
+---
+title: "Sensor Clamping Fixture for Continuous Glucose Monitor Manufacturing"
+date-range: "Aug 2026 – Dec 2026"
+description: "Designed and prototyped several sensor clamping fixtures to reduce Continuous Glucose Monitor manufacturing cycle time and improve operator ergonomics."
+title-block-style: none
+subtitle : ""
+image: "images/printedsammy.png"
+categories:
+ - "Mechanical Design"
+ - "Manufacturing"
+skills: "SolidWorks, Mechanical Design, Prototyping, Optimization, Manufacturing, Geometric Dimensioning & Tolerancing (GD&T), Project Management, Technical Documentation"
+roles: "Friction/slide Lock Design Lead, Torsion Spring Clip Design Lead (Team of 7)"
+---
+
+<div class="project-metadata-bar">
+ <div><strong>Timeline:</strong> {{< meta date-range >}}</div>
+ <div><strong>Skills:</strong> {{< meta skills >}}</div>
+ <div><strong>Roles:</strong> {{< meta roles >}}</div>
+</div>
+
+**Note: In this writeup, I have excluded various images from our team's site visit to MiniMed's headquarters in Northridge, CA, as I am unsure if MiniMed would allow them to be shared. Our team received approval to share our specific project details online, as long as they are unrelated to the MiniMed sensor electroplating chemical recipes.**
+
+:::{.columns}
+::: {.column width="49%"}
+
+![I lead the preliminary design of this friction/slide lock](images/printedsammy.png)
+
+![I lead the full design of this torsion spring clip](images/clippy_closed.png)
+
+:::
+
+::: {.column width="2%"}
+:::
+
+::: {.column width="49%"}
+**Overview of Work:**
+
+Contract project to reduce Continuous Glucose Monitor sensor manufacturing cycle time and improve operator ergonomics through designing and producing a new sensor electroplating fixture device.
+
+Key outcomes:
+
+- Optimized Continuous Glucose Monitor sensor manufacturing by **reducing cycle time (30+ to &lt;15 sec per fixture)** & improved operator ergonomics
+- **Led the design of 2 new clamping mechanisms** (friction/slide lock and torque spring clip) from low-resolution prototypes to fully 3D-printed fixtures ready for testing
+- Researched suitable materials to **meet ISO 7 cleanroom standards** and withstand **highly corrosive electroplating baths during 24/5 use**
+- Presented project progress and held interactive design test sessions for 14 students, and formally **executed test plans** for 3 finalized designs
+
+:::
+:::
+
+# Introduction and Background
+MiniMed is a medical technology company that produces continuous glucose monitoring (CGM) devices. Their devices aim to ease the burden of diabetes on patients through automated insulin delivery. CGMs are small, wearable devices that track blood sugar levels in real time. The CGM sensor is small and flexible and inserted through the skin into the interstitial fluid surrounding the user’s cells. The sensor converts the glucose into current through chemical reactions and the data is then wirelessly transmitted to the user’s online app. The app displays sugar levels, trends, and warning alarms. Each CGM can be used for 10-14 days before the device must be replaced. The existing manufacturing process for MiniMed’s devices has room for optimization due to the manual labor involved, particularly for sensor fabrication. The team is looking to improve the electrochemical impedance spectroscopy (EIS) and electroplating processes to lower costs for MiniMed and increase accessibility for patients.
+
+One of the early steps in the sensor manufacturing process is to electroplate the sensor’s electrodes to create a base chemical layer. At this stage in the manufacturing process, the sensors are made in plates that have 48 sensors per plate [1]. During the electroplating process, the sensor plates are secured with hex nuts both manually and with a torque wrench and submerged in a chemical solution. The fixture provides a constant force that is required for the sensor plate and PCB to mate. This creates an electrical connection between the sensor plate and the fixture so that the desired metal coating can be transferred from the anode to the cathode [1]. The fixture incorporates the anode, which contains the metal that is used as the plating, and the cathode incorporates the sensor plate and the component is the part that is being plated [2]. The chemical bath allows for an electrical current to be carried between the two electrodes.
+
+After electroplating, the quality of the setup is validated through the EIS systems. The EIS takes imaginary impedance measurements by applying a phosphate buffer [2]. The setup for the EIS process is similar to electroplating in which the sensor plate needs to be secured in the fixture, is submerged in a chemical solution, and is electrically charged. A clamping bar is currently used to secure the sensor plate to the electroplating and EIS fixtures. A torque driver is used to tighten two hex nuts on the clamping bar to fasten the sensor plate to the fixture, forming an electrical connection [4]. The sensor plate needs to be manually aligned to contact pads of the sensor plate. The sensor plates are not uniformly manufactured, so the sensors are in different locations in each plate, meaning the alignment process cannot be automated easily.
+
+The electroplating process requires four recipes and the EIS process requires two recipes. Each plate is processed one side at a time; the portion of the sensor plate under the clamping bar needs to be rotated outward to complete the coating of the whole sensor plate. The next recipe cannot be coated until both sides have been submerged in the recipe. This means that the sensor plate needs to be flipped, realigned, and secured in the fixture between each recipe; the nuts need to be unscrewed, then retorqued after each recipe. This process is tedious, with operators currently unscrewing and torquing the parts 192 times for each full cycle. Since the nuts are repeatedly loosened and tightened they can wear down quickly, break or get lost easily. If the two nuts are not uniformly tightened, then the sensor plates could break or the electrical connection could fail and act as an open circuit instead. 
+
+This project focuses on decreasing the cycle time needed to produce the sensors by redesigning and optimizing the clamp system. One way to improve the securing fixture and its cycle time is by removing the nuts since they are wear components that take up time to screw and unscrew between plating. It is crucial to consider the ergonomics of the design since the fixturing process is very repetitive and the sensor plates are small. When securing the clamp the operators should be able to use their entire hand if they need to push or pull; the load should be spread out through the operator’s joints. Ideally, the sensor plate can be aligned with one hand while the clamping fixture can be operated with the other hand.
+
+Furthermore, the design cannot cause any damage to the sensor plates, as this would impact the production throughput. Specifically, the design should provide a relatively constant linear force across the whole plate, enough to secure the plate firmly in place without any risk of cracking the plate.
+
+The design should aim to minimize additional costs to MiniMed through considering wear part lifetimes, components that can be easily lost, and maintenance costs. The components in the design should last as long as possible with minimal maintenance needed, and be easily used without frequent replacement.
+
+The sensor alignment on the electroplating fixture PCB cannot be modified since there are electrodes on it which the sensor must be vertically aligned with. If the sensor is not aligned with the electrodes properly, the electroplating process can fail as the sensor will not be fully plated.
+
+The team’s design must consider the physical factors of the electroplating process. There are dimensional constraints due to the robotic arm and bath size used in the electroplating process. The design’s materials must be compliant with ISO 7 cleanroom specifications and be resistant to corrosion to withstand continuous cycles in the electroplating bath without degrading.
+
+## Problem Framing
+The team came up with the following problem statement, outlining MiniMed's requirements:
+
+The 2026-27 MiniMed Clinic Team aims to redesign MiniMed’s current fixture clamping system for sensor plates to reduce the cycle time of the electroplating and EIS sensor fabrication processes and improve the ergonomics of posture and fine motor movements for the human operator.
+
+The team defines objectives for the design as desired features or behaviors the design should aim to fulfill. These features and behaviours direct the team's work. The design may completely or partially fulfill, or not achieve these objectives at all, but the more objectives that are fulfilled make for a better design [3].
+
+Objectives for the fixturing device include:
+
+- Minimize cycle time
+- Maximize consistency between force on all edges
+- Minimize pressure on user fingers
+- Maximize proximity to resting positions during use
+- Maximize design intuitiveness for users with no engineering background
+
+The team defines constraints for the design as a restriction on the design’s characteristics. These restrictions are framed as a binary requirement, which makes it straightforward to see if any designs violate these limits. If even one limit is broken, then the design must be rejected [3].
+
+The design must meet the following constraints:
+
+- The force applied on the sensor plate by the device must not damage the plate but hold it in place without movement
+- Must fit within the rinse bath
+- Must meet ISO 7 cleanroom requirements
+- Must operate continuously 24/5
+
+The team defines functions for the design as an input that is transformed into an output. In other words, a function is a specific task or action that the design performs [3].
+
+The design should perform the following functions:
+
+- Apply the holding force onto the plate perpendicularly
+- Align the sensor plate to the zebra strips (electrically conductive rubber strips) of the electroplating fixtures
+- Hold the setup in place during the electroplating and EIS processes
+
+# Design Alternatives
+After researching the current clamping system, the team individually brainstormed design alternatives to improve the clamping processes. Then, the team worked in groups to narrow down to the ideas that appeared to have the most potential. These groups became formal subteams that ideated on their design alternative. In this section the ideation process and design choices are explained for each design alternative.
+
+I specifically led the design of the Friction/slide Lock and Tosrion Spring Clip designs and have written more about the ideation and design process in those sections. Feel free to skip ahead!
+
+## Gear-based Dual Screwdriving Mechanism
+
+This design alters very little from the existing process to allow for easy implementation into the current system and provide a simple design. The design is driven by a singular knob for the operator to turn using their hand, the existing torque wrench, or both depending on their preference. The torque is transferred to the existing lead screws and translated into vertical clamping motion through a gear system shown in Figure 1. The system consists of a central gear that is turned by the knob, connected to a two-part gear system on each side. The gear on each lead screw is threaded so that when the gear turns it will move up or down along the screw.
+
+![Figure 1. Top view of gear mechanism](images/greg_top.png)
+
+The gear system is contained within a sandwich-style housing that allows the upward movement of the gears to move the entire clamp upward (Figure 1).
+
+![Figure 2. Assembly of gear design showing the gear system in the housing](images/greg_side.png)
+
+The major benefit of this design is that the one knob-turning motion is capable of driving both sides of the clamp, which has potential to reduce cycle time and improve ergonomics. During regular operation, the mechanism does not leave the track of the vertical lead screws, so the sensor plate must be slid in from the front. Since the housing can be moved up, there is enough clearance available such that this constraint does not cause problems. One option to make this design achieve the prescribed clamping force is to use a torque wrench since there is a hex nub on the top of the centralized knob that is the same dimensions of a 10-32 hex nut that the current torque wrench is sized for. Operators can use the torque wrench set to the right value. Another option is to determine how many revolutions it takes to achieve the required force and create a simple procedure for the operators to follow. This would eliminate the torque wrench from the operation as a whole. Once it is moved down, the clamp mechanism compresses the sensor plate into the rubber zebra strips, which provides enough static friction to fix the plate in place. The clamping strength has been validated through vigorous shaking tests where the sensor plate stays fixed even after movements are applied that are approximately five times faster than what occurs during the electroplating or EIS processes.
+
+::: {layout-ncol=2}
+![Figure 3. 3D printed gear prototype isometric view](images/printedgreg_side.png)
+
+![Figure 4. 3D printed gear prototype top view](images/printedgreg_top.png){width=76%}
+:::
+
+As shown in Figure 3 and Figure 4 above, the team successfully fabricated a prototype with entirely 3D printed parts. All parts were printed from PLA plastic, and generic bolts and nuts were used to hold the top and bottom housings together. In the future, a professional fabrication of this piece would require CNC milling of the housing components and the centralized knob. The team would outsource to a vendor to manufacture the gears since they are too small to be found from common supply companies such as McMaster-Carr.
+
+## Friction/slide Lock Mechanism for Compression Fixturing
+
+This design alternative consists of a spring-loaded bar with a slide-lock mechanism to secure the manually aligned substrate plate to the PCB (Figure 5). The goal of this design is to reduce wear components while locking the plates in a single, intuitive motion.
+
+![Figure 5. CAD design of the wedge bracket and force bracket](images/sammy_side.png)
+
+The wear components that this design alternative eliminates are bolts and nuts. These components can easily be dropped, lost, mis-assembled, and increase cycle time. The design does introduce springs, which are a wear part but may last longer than nuts and bolts in this use case. The main components of this design include a wedge shaped sliding bracket plate, shown in Figure 6, and a force bracket plate.
+
+![Figure 6. Isolated view of wedge bracket CAD design](images/sammy_wedge.png)
+
+In the unlocked position, the wedge bracket is slid to the front of the PCB to release the bottom force plate from the PCB surface. This grants the operator freedom to insert zebra strips and provides clearance for the sensor substrate plate to be placed onto the PCB. The wedge translates horizontally which simultaneously results in downwards motion of the bottom force plate. When the wedge bracket is in its locked position, the force plate contacts the substrate plate such that the force of friction prevents rotation or translation.
+
+![Figure 7. 3D printed friction/slide lock in clamped position](images/printedsammy.png)
+
+With this design, operators simply have to slide the wedge bracket to the locked position to lock the whole setup and clamp the substrate plate in place, and slide the plate back to the unlocked position to release the substrate plate. The simplicity of the design allows for one-handed use for operators and ergonomics that don’t cause strain for the operators.
+
+| Description | Supplier | Supplier Part # | Unit Price | Quantity | Total |
+|-------------|----------|-----------------|------------|----------|-------|
+| 316 Stainless Steel Binding Barrel (8–32 Thread Size, ⅝” Long, Packs of 1) | McMaster-Carr | 92463A721  | $5.66 | 4 | $22.64 |
+| 316 Stainless Steel Slotted Flat Head Screw (8 –32 Thread Size, ½” Long) | McMaster-Carr | 91858A194 | $7.31 | 1 (Pack of 50) | $7.31 |
+
+: Table 1. Friction/slide lock bill of materials
+
+## Torsion Spring Clip Fixturing Mechanism
+
+This design alternative consists of a torsion-spring loaded clip to minimize the operator movement and force needed to raise and lower the clip (Figure 8). The components of the design include a torsion spring holder, the clamp/lever, four identical torsion springs, and two M6 screws. The torsion spring holder and clamp/lever include grooves for one side of the torsion spring legs to sit in. The groove depth is set so that there is enough clearance for the spring legs to sit flush within the channels at all times, accounting for the outer diameter of the torsion springs. The M6 screws serve as the axle of the system, so that the clamp/lever can rotate about the torsion spring outer diameter while still fixed to the spring holder. This design eliminates any components that can be dropped, lost, or mis-assembled, since none of the assembly is taken apart during operation.
+
+![Figure 8. SolidWorks CAD of clip fixture (excluding springs)](images/clippy_full.png)
+
+To align the sensor in place or replace zebra strips, the operator would push down on the angled lever to lift the clip (Figure 9). After this, letting go of the lever forces the clip back down and clamps the sensor plate in place (Figure 10). This speeds up the alignment and fixing process through a single step. Additionally, the clamp lifts up enough for the operator to easily swap out the zebra strips.
+
+::: {layout-ncol=2}
+![Figure 9. 3D printed clip fixture in unclamped position](images/clippy_open.png)
+
+![Figure 10. 3D printed clip fixture in clamped positions](images/clippy_closed.png){width=96%}
+:::
+
+Currently, the design uses four corrosion-resistant springs in parallel. This was done because through iteration, using fewer springs or springs of lower maximum torque could not get the design to pass the vigorous shaking test. The angle of the lever further contributes to the ample clamping force, while still allowing the zebra strips to be changed out easily through vertically lifting the clamp by enough height. 
+
+M6 screws were used because they are readily available screws that provide minimal but ample clearance to not scratch the inner diameter of the springs while not being too small so as the springs would wobble when torque is applied or be resting at different positions. If the springs wobbled or rested at different positions, the clamping force exerted at each edge of the sensor plate would be different. 
+
+The axle position is close to the center of the PCB because it uses the small screws on the side of the existing metal fixture to keep it in place. It relies on how the metal offsets stick out perpendicular to the PCB to prevent the spring holder from tilting or warping when torque is applied. Additionally, if the axle was closer to the sensor plate, it could apply a greater force on the sensor plate with the same lever angle, but this would prevent the clamp from lifting up enough to replace the zebra strips easily.
+
+| Description | Supplier | Supplier Part # | Unit Price | Quantity | Total |
+|-------------|----------|-----------------|------------|----------|-------|
+| M6 Hex Head Screw (12mm Length) | McMaster-Carr | 92722A126 | $4.29 | 2 | $8.58 |
+| Corrosion Resistant Torsion Spring | McMaster-Carr | 9287K214 | $5.21 | 4 | $20.84 |
+| Abrasion-Resistant Polyurethane Rubber Sheet | McMaster-Carr | 8716K61  | $33.84 | 1 | $33.84 |
+
+: Table 2. Clip fixture bill of materials
+
+## Eliminated Ideas
+### Barrel Cam Clamp
+This design alternative consists of a barrel cam that converts rotation motion into linear motion [5]. As shown in Figure 11, the design has a rotating drum (the barrel) with a continuous path machined into the circumference of the drum and a follower that sits inside the machined path [6]. The follower is the vertical rectangular prism connected to the horizontal cylinder shown in Figure 5.11, which attaches to the long horizontal bar, shown in Figure 12, that translates vertically as the drum rotates because it is constrained by the motion along the path.
+
+::: {layout-ncol=2}
+![Figure 11. Individual cam design](images/camprototype.png){width=80%}
+
+![Figure 12. Connected barrel cams secured to fixture](images/camonPCB.png)
+:::
+
+The barrel cam design has a barrel cam on each side of the PCB fixture with the attachment point being the existing hole on the sensor plate mating with the corresponding hole on the barrel cam (Figure 12). The bar that provides linear force to the sensor plate is connected to each barrel cam, with followers resting in mirrored positions on either cam. The rotation of one barrel cam synchronously rotates the second barrel cam, which causes vertical translation of the bar, providing the linear force necessary to lock the sensor plate.
+
+![Figure 13. 3D printed prototype at five times the size of the CAD model](images/printedCAM.png)
+
+To decide whether to pursue this design alternative, the benefits, disadvantages, and relevant metrics were considered after 3D printing a prototype (Figure 13). One benefit of this design alternative is its intuitive design, since the operator can turn either cam. A simple rotation of either knob on the barrel cam results in even vertical translation of the bar that restricts the sensor plate from moving. Another advantage of this design is that the clamp always provides a linear, consistent force and does not depend on the operator’s strength. In addition, the design minimized wear parts by using a barrel cam mechanism.
+
+Despite the positives to the design, it is difficult to connect the two clamps. The two followers that are in the respective barrel cam paths experience great friction. This amount of friction hinders the vertical translation of the bar that provides linear force to the sensor plate, therefore serving as a critical failure mode for the design. In addition, it is difficult to design a locking mechanism and an extruded path to provide the appropriate clamping force for the barrel cam. Also, the knob is too small and using two fingers to move it can strain the operators’ hands over time.
+
+Weighing the advantages and disadvantages of the design, as well as design objectives such as ergonomics and cycle time reduction, the team concluded that this design is not substantially better than other design alternatives. This resulted in the team deciding to not pursue this design as a potential solution.
+
+### Vice Grip Clamp
+The idea behind this design was to use the same mechanism that vice grip pliers have. This mechanism relies on a 4 bar linkage with a lever, a base, and two pivot bars, as depicted in Figure 14 and Figure 15. Pushing the lever down causes the pivot bar to snap into place once it gets pushed past a certain point. This action then presses the other pivot bar down over the note pad.
+
+::: {layout-ncol=2}
+![Figure 14. Example vice clamp in unclamped position [7]](images/viceunclamped.png)
+
+![Figure 15. Example vice clamp in clamped position [7]](images/viceyclamped.png){width=90%}
+:::
+
+For this design, the team did not want all the stress to be concentrated on two points, so instead they wanted to utilize the existing clamping bar. This bar is as wide as the PCB securing piece, so to clamp the sensor plate completely down, the PCB securing piece would need to be wider, and then a pivot point would be created on the base (Figure 16).
+
+![Figure 16. Where the pivot point would need to be added](images/viceyposition.png)
+
+The team decided not to pursue this design alternative since the pivot point addition would require extensive modification to the existing setup and the design implementation could be much harder compared to the other design alternatives. Additionally, the team has other design alternatives that would work just as well with less intrusive modifications.
+
+## Additional Tool: Work Docking Station
+Aside from the different clamping designs proposed, the team recognized a space for a complementary device that could further lower cycle time and improve ergonomics when used alongside an improved clamping mechanism.
+
+A recurring challenge during assembly is reliably aligning the plate's sensor contact pads with the PCB. This was potentially due to the contact pad being elevated higher than the table, causing the end of the plate to sag from the PCB down to the table. The team believes this could make alignment much more difficult for operators. To combat this, a 'Docking Station' was created for operators to use as an aid to maintain the PCB and sensor plate height constant during alignment (Figure 17).
+
+![Figure 17. Preliminary CAD of docking station](images/dockingstation.png)
+
+During use, the 'Docking Station' pad may be placed in front of the operator so that each PCB board can be easily slid for ease of sensor plate alignment. The bottom of the pad has frictional rubber as a feature to prevent the pad from moving around during use without being a permanent fixture. The added height of the 'Docking Station' ensures that the sensor plate does not fall onto the table during assembly. Since the device is free-standing, operators have the freedom to choose to utilize the 'Docking Station'. Discussion about material selection such as aluminum or rubber was briefly mentioned, so this future research is planned to be done in the spring.
+
+# Testing and Evaluation
+## Test Plans
+The test plans outlined below were made to respond to each objective the team defined previously. To validate the test objectives before they are used with MiniMed, the team conducted preliminary test runs with a group of 3 volunteer participants with limited interaction with the MiniMed PCB sensor aligning and fixturing process. Recruiting outside testers was especially important since those who are unfamiliar with the project could offer fresh, unbiased perspectives and would be more likely to reveal usability issues that those who are familiar with design might not think of.
+
+The purpose of the preliminary test run was to check that the metrics are clear, measurable, and capable of encapsulating the performance that the design needs to be able to demonstrate to be successful. Observations from the run, including participant feedback, difficulties during use, and any ambiguity in the procedures, either with the devices themselves or the procedures and metrics, was used to revise the
+test plan and the design as required. Then, in the spring semester, the revised test plan and/or designs would be carried out with MiniMed
+operators and technicians.
+
+### Test 1: Minimize cycle time
+Equipment needed: Team prototype, user, stopwatch, sensor plate
+
+1. A MiniMed team member starts the stopwatch.
+2. The user will secure and release the sensor plate. Specifically, this means:
+    a. The user places the sensor plate into the prototype, with individual sensors aligned with the indicators on the PCB.
+    b. The user secures the sensor plate in place with the team prototype.
+    c. The user releases the sensor plate with the team prototype.
+    d. The user takes the sensor plate out and flips it upside down (180°).
+    e. The user places the upside-down sensor plate back into the prototype, again aligning the individual sensors with the indicators on the PCB.
+    f. The user secures the sensor plate in place with the team prototype.
+    g. The user releases the sensor plate with the team prototype.
+    h. The user takes the sensor plate out of the team prototype.
+3. Stopwatch is stopped once the user is done.
+4. The time is recorded in a spreadsheet.
+5. Steps 1-4 are repeated 4 more times.
+6. Take the average of the recorded times to find the average time it takes to complete this process.
+7. Steps 1-6 are done again for the next user.
+
+### Test 2: Maximize consistency between force on all edges
+Equipment needed: Team prototype, user, sensor plate
+
+(For preliminary testing)
+1. The user will align and secure the sensor plate.
+2. The user will:
+    a. Shake it vigorously for 5 seconds.
+    b. Attempt to move the sensor plate with their fingers (wiggling it out of its fixed position).
+
+(Testing using single-point force sensors)
+1. The team will secure the sensor plate in place.
+2. Document the recorded force on a spreadsheet.
+3. Repeat steps 1-2 3 more times.
+4. Take the average of all four trials to find the average force applied.
+
+### Test 3: Minimize pressure on user fingers
+Equipment needed: Team prototype, user, sensor plate
+
+1. The user will secure and release the sensor plate. Specifically, this means:
+    a. The user places the sensor plate into the prototype, with individual sensors aligned with the indicators on the PCB.
+    b. The user secures the sensor plate in place with the team prototype.
+    c. The user releases the sensor plate with the team prototype.
+    d. The user takes the sensor plate out and flips it upside down (180°).
+    e. The user places the upside-down sensor plate back into the prototype, again aligning the individual sensors with the indicators on the PCB.
+    f. The user secures the sensor plate in place with the team prototype.
+    g. The user releases the sensor plate with the team prototype.
+    h. The user takes the sensor plate out of the team prototype.
+2. The user is questioned on the following:
+    a. Do your fingers hurt, feel uncomfortable, feel fine, or have another feeling not described?
+    b. How many rounds do you think you could do before you get physically tired of doing the same motion?
+
+### Test 4: Maximize proximity to resting positions during use
+Equipment needed: Team prototype, user, sensor plate, camera
+
+1. A team member will start the camera to take a video of the user.
+2. The user will secure and release the sensor plate. Specifically, this means:
+    a. The user places the sensor plate into the prototype, with individual sensors aligned with the indicators on the PCB.
+    b. The user secures the sensor plate in place with the team prototype.
+    c. The user releases the sensor plate with the team prototype.
+    d. The user takes the sensor plate out and flips it upside down (180°).
+    e. The user places the upside-down sensor plate back into the prototype, again aligning the individual sensors with the indicators on the PCB.
+    f. The user secures the sensor plate in place with the team prototype.
+    g. The user releases the sensor plate with the team prototype.
+    h. The user takes the sensor plate out of the team prototype.
+3. Repeat Steps 1-2 two more times.
+4. The team members will analyze the videos to observe how much movement was created, and take the average of the number of movements over the three trials.
+
+### Test 5: Minimize amount of wear parts
+Equipment needed: Team prototype
+
+1. Observe each prototype and count the number of wear parts.
+
+### Test 6: Maximize design intuitiveness for users with no engineering background
+Equipment needed: Team prototype, user, sensor plate
+
+1. The user will secure and release the sensor plate. Specifically, this means:
+    a. The user places the sensor plate into the prototype, with individual sensors aligned with the indicators on the PCB.
+    b. The user secures the sensor plate in place with the team prototype.
+    c. The user releases the sensor plate with the team prototype.
+    d. The user takes the sensor plate out and flips it upside down (180°).
+    e. The user places the upside-down sensor plate back into the prototype, again aligning the individual sensors with the indicators on the PCB.
+    f. The user secures the sensor plate in place with the team prototype.
+    g. The user releases the sensor plate with the team prototype.
+    h. The user takes the sensor plate out of the team prototype.
+2. The user is questioned about their opinion on the following:
+    a. How intuitive does the design feel?
+    b. What mistakes do you think you made in using the design?
+
+### Test 7: Minimize wear time of part
+Equipment needed: SolidWorks CAD of prototype
+
+1. Use SolidWorks Simulation and conduct FEA stress analysis on the gear and spring parts. Ensure that the gear and spring parts have the correct material attributed to them.
+2. Take a screenshot of the stress analysis results and save them. Record the stress values that cause the part to break.
+
+### Test 8: Minimize maintenance (replacing wear part)
+Equipment needed: Team prototype, user, repair tools, stopwatch, notebook
+
+1. Start stopwatch. If replacing the wear part on a prototype takes multiple days, instead use a notebook to keep a tally of how many days have passed.
+2. Use the repair tools and appropriate techniques to replace the wear part on the prototype.
+3. Once the wear part is replaced, stop the stopwatch or notebook tally.
+4. Repeat Steps 1-3 two more times on the same prototype.
+5. Repeat Steps 1-4 for the next prototype.
+
+### Metrics
+In addition to the test plans, the team formed metrics (shown below) to score the designs for each test.
+![Figure 18. Metrics](images/metrics.png)
+
+## Preliminary Results
+The team carried out the test plans for design intuitiveness, pressure on user fingers, and cycle time with a group of 3 students with limited interaction with the MiniMed PCB sensor aligning and fixturing process. Videos were filmed to evaluate their proximity to resting positions while using the prototypes, but these have not been fully reviewed and evaluated yet.
+
+The torsion spring clip performed the best for all three tests.
+
+For maximizing design intuitiveness, the torsion spring clip scored an average of $4.\overline6$ while the gear screwdriving mechanism averaged $4.\overline3$ and the friction/slide lock averaged 4. Two of the three users immediately started using the torsion spring clip without instruction, while one user was slightly confused what the M6 screws holding the torsion springs in place were for, and needed some instruction to get started. Afterwards, there were no issues using the torsion spring clip. For the friction/slide lock, one of the users didn't need any instruction to use the clamp, but didn't actually understand how it kept the sensor plate in place. The other two users needed help getting started, and commented that it was intuitive once you realised one side of the lock was thicker, but intuitiveness could be improved by having an arrow to indicate the sliding direction and reducing the visual alignment slot hole size. For the gear screwdriving mechanism, two of the three users got confused that the screwing knob could come on and off, and struggled with taking it on and off as it didn't stay in while screwing. Additionally, the three users thought it was difficult to tell when to stop screwing, and the mechanism was often overtorqued. 
+
+For minimizing pressure on user fingers, the torsion spring clip scored an average of 5 while the friction/slide lock averaged $4.\overline3$ and the gear screwdriving mechanism averaged $4.\overline6$. For the torsion spring clip, users thought they could perform the fixturing motions over 1000 times without getting tired, and made the point that if they did get tired, the design made it really easy to fixture with different parts of the body (ie. pressing down with the palm or wrist) rather than just using their fingers. They overall thought they would get tired mentally more quickly than physically tired. The gear screwdriving mechanism did not have major issues either. Users thought the friction/slide lock produced the most pressure on their fingers, even though it was minimal. A lot of the pressure on their fingers came from pushing the lock to its maximum position and trying to readjust it further afterwards.
+
+For minimizing cycle time, the torsion spring clip took on average 14.23 seconds to secure and fixture twice, while the friction/slide lock averaged 19.73s and the gear screwdriving mechanism averaged 27.18s. In one of the gear screwdriving mechanism trials, the user failed to secure the sensor plate as the internal gears slipped and tilted the fixturing mechanism. Additionally, the team is unsure if in another trial, the user overtorqued the gear mechanism so much that it cracked the sensor plate. Note that the team does not have a formally recorded cycle time for the original fixturing device, but it takes longer than the gear screwdrivng mechanism to secure and fixture (the worst performing design in this test).
+
+Overall, the users agreed that torsion spring clip performed the best, followed by the friction/slide lock and the gear screwdriving mechanism, which lines up with the rating via metrics. Improvements to the current prototypes include: putting a rubber layer on the inside of the torsion spring clamp to increase clamping force, adding markings or linear rails to the friction/slide lock for better user intuitiveness and ensuring the bracket doesn't slide in tilted, and modifying/fully manufacturing the gear screwdriving mechanism to minimize gear slipping and preventing overtorquing.
+
+# Conclusions and Next Steps
+The current design alternatives and test plans are in good shape for formal evaluation, but the team may consider making final modifications before testing with MiniMed operators. After testing with them, the team will downselect to one design alternative that will be further refined using operator feedback and metric evaluation. It will then be fabricated to ISO7 cleanroom standards (ie. using anodized aluminum for its minimal shedding and ability to withstand the corrosive electroplating baths) with additional testing and iteration as needed if opportunities for design improvements arise. Final testing and production line integration verification, along with producing industry-standard manufacturing deliverables (technical drawings, SolidWorks Pack and Go, Bill of Materials (BOM), process routers, and maintenance guides) will be conducted for future MiniMed reference and fabrication.
+
+# References
+[1] M. Watkins, M. Cianchetti, and D. Albonesi, “Shared reconfigurable architectures for CMPs,” in Intl. Conf. on Field Programmable Logic and Applications (FPL `08), Heidelberg, Germany, Sept. 2008, pp. 299-304.
+
+[2] Q. Yang and K. Bergman, “Performance of the Data Vortex switch architecture under nonuniform and bursty traffic,” J. Lightwave Technology, vol. 20, no. 8, pp. 1242-1247, Aug. 2002.
+
+[3] P. Cha, J. Rosenberg, and C. Dym, Fundamentals of Modeling and Analyzing Engineering Systems, New York: Cambridge University Press, 2000.
+
+[4] “SN7404 Hex Inverters Data Sheet,” Jan. 2004 [Online]. Available: http://focus.ti.com/lit/ds/symlink/sn74ls04.pdf. [Accessed: August 22, 2010].
+
+[5] D DesignHub, Barrel Cam (Cylindrical Cam) Mechanism, (Sept. 26, 2022). Accessed: Nov. 29, 2026. [Video]. Available: https://www.youtube.com/watch?v=2uER8vyyJiQ
+
+[6] R. Dickson, “Cylindrical Cam: How It Works, Diagram & Examples,” Firgelli Automations, Apr. 29, 2026. https://www.firgelliauto.com/blogs/mechanisms/cylindrical-cam (accessed Nov. 29, 2026).
+
+[7] Craighill, "Help us design our new desk pad! We've been working on this project for a few months now and thought it would be a good idea to get your input. Please drop any ideas or references below and follow along to see where we take this next.," Facebook, n.d. [Online]. Available: https://www.facebook.com/reel/904952972551225. [Accessed: Nov. 22, 2026].

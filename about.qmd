@@ -19,7 +19,7 @@ page-layout: full
 
 <i class="bi bi-geo-alt-fill"></i> Vancouver, British Columbia, Canada
 
-<i class="bi bi-geo-alt-fill"></i> Hong Kong, Hong Kong
+<i class="bi bi-geo-alt-fill"></i> Hong Kong, Hong Kong SAR
 
 <i class="bi bi-linkedin"></i> [LinkedIn](https://www.linkedin.com/in/ko12nat/)
 
