@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://natalieko2024.github.io/about.html</loc>
-    <lastmod>2026-10-31T01:18:24.109Z</lastmod>
+    <lastmod>2026-12-23T08:57:51.219Z</lastmod>
   </url>
   <url>
     <loc>https://natalieko2024.github.io/projects.html</loc>
@@ -29,27 +29,23 @@
     <lastmod>2026-12-15T07:02:12.033Z</lastmod>
   </url>
   <url>
-    <loc>https://natalieko2024.github.io/drafts/E80Fluids/index.html</loc>
-    <lastmod>2026-10-26T20:13:48.168Z</lastmod>
+    <loc>https://natalieko2024.github.io/drafts/multiCycleProcessor/index.html</loc>
+    <lastmod>2026-10-26T20:13:48.173Z</lastmod>
   </url>
   <url>
-    <loc>https://natalieko2024.github.io/drafts/encryption/index.html</loc>
-    <lastmod>2026-10-28T02:51:54.372Z</lastmod>
+    <loc>https://natalieko2024.github.io/drafts/E79Bot/index.html</loc>
+    <lastmod>2026-10-30T22:15:42.317Z</lastmod>
   </url>
   <url>
-    <loc>https://natalieko2024.github.io/experience/ubc-intern.html</loc>
-    <lastmod>2026-10-31T01:18:24.112Z</lastmod>
+    <loc>https://natalieko2024.github.io/resume.html</loc>
+    <lastmod>2026-12-31T13:25:09.877Z</lastmod>
   </url>
   <url>
-    <loc>https://natalieko2024.github.io/experience/minimed-clinic.html</loc>
-    <lastmod>2026-10-31T01:18:24.111Z</lastmod>
+    <loc>https://natalieko2024.github.io/experience/biophotonics-lab.html</loc>
+    <lastmod>2026-10-31T01:18:24.110Z</lastmod>
   </url>
   <url>
-    <loc>https://natalieko2024.github.io/experience/repair-work.html</loc>
-    <lastmod>2026-10-31T01:18:24.111Z</lastmod>
-  </url>
-  <url>
-    <loc>https://natalieko2024.github.io/experience/cathay-intern.html</loc>
+    <loc>https://natalieko2024.github.io/experience/e4-work.html</loc>
     <lastmod>2026-10-31T01:18:24.110Z</lastmod>
   </url>
   <url>
@@ -57,24 +53,32 @@
     <lastmod>2026-11-01T06:32:57.815Z</lastmod>
   </url>
   <url>
-    <loc>https://natalieko2024.github.io/experience/e4-work.html</loc>
+    <loc>https://natalieko2024.github.io/experience/cathay-intern.html</loc>
     <lastmod>2026-10-31T01:18:24.110Z</lastmod>
   </url>
   <url>
-    <loc>https://natalieko2024.github.io/experience/biophotonics-lab.html</loc>
-    <lastmod>2026-10-31T01:18:24.110Z</lastmod>
+    <loc>https://natalieko2024.github.io/experience/repair-work.html</loc>
+    <lastmod>2026-10-31T01:18:24.111Z</lastmod>
   </url>
   <url>
-    <loc>https://natalieko2024.github.io/resume.html</loc>
-    <lastmod>2026-10-31T01:18:24.118Z</lastmod>
+    <loc>https://natalieko2024.github.io/experience/minimed-clinic.html</loc>
+    <lastmod>2026-10-31T01:18:24.111Z</lastmod>
   </url>
   <url>
-    <loc>https://natalieko2024.github.io/drafts/E79Bot/index.html</loc>
-    <lastmod>2026-10-30T22:15:42.317Z</lastmod>
+    <loc>https://natalieko2024.github.io/experience/ubc-intern.html</loc>
+    <lastmod>2026-10-31T01:18:24.112Z</lastmod>
   </url>
   <url>
-    <loc>https://natalieko2024.github.io/drafts/multiCycleProcessor/index.html</loc>
-    <lastmod>2026-10-26T20:13:48.173Z</lastmod>
+    <loc>https://natalieko2024.github.io/drafts/encryption/index.html</loc>
+    <lastmod>2026-10-28T02:51:54.372Z</lastmod>
+  </url>
+  <url>
+    <loc>https://natalieko2024.github.io/drafts/E80Fluids/index.html</loc>
+    <lastmod>2026-10-26T20:13:48.168Z</lastmod>
+  </url>
+  <url>
+    <loc>https://natalieko2024.github.io/projects/miniMed/index.html</loc>
+    <lastmod>2026-12-31T13:23:30.629Z</lastmod>
   </url>
   <url>
     <loc>https://natalieko2024.github.io/projects/crystalRadio/index.html</loc>
@@ -98,6 +102,6 @@
   </url>
   <url>
     <loc>https://natalieko2024.github.io/index.html</loc>
-    <lastmod>2026-12-15T06:59:16.260Z</lastmod>
+    <lastmod>2026-12-27T15:27:10.681Z</lastmod>
   </url>
 </urlset>

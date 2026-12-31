@@ -1,0 +1,1404 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Designed and prototyped several sensor clamping fixtures to reduce Continuous Glucose Monitor manufacturing cycle time and improve operator ergonomics.">
+
+<title>Sensor Clamping Fixture for Continuous Glucose Monitor Manufacturing – NK/MECH</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-98c7eacc04dc8a1fe11fe799e0cd156c.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-5c63aebb649818f6f5321b45920f1531.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-98c7eacc04dc8a1fe11fe799e0cd156c.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-cd60a874067294cd65c3e5a97f2f71e1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-59c833cd1e043adc3755b69bc2a5220f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-cd60a874067294cd65c3e5a97f2f71e1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">NK/MECH</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../resume.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Outline</h2>
+   
+  <ul>
+  <li><a href="#introduction-and-background" id="toc-introduction-and-background" class="nav-link active" data-scroll-target="#introduction-and-background">Introduction and Background</a>
+  <ul class="collapse">
+  <li><a href="#problem-framing" id="toc-problem-framing" class="nav-link" data-scroll-target="#problem-framing">Problem Framing</a></li>
+  </ul></li>
+  <li><a href="#design-alternatives" id="toc-design-alternatives" class="nav-link" data-scroll-target="#design-alternatives">Design Alternatives</a>
+  <ul class="collapse">
+  <li><a href="#gear-based-dual-screwdriving-mechanism" id="toc-gear-based-dual-screwdriving-mechanism" class="nav-link" data-scroll-target="#gear-based-dual-screwdriving-mechanism">Gear-based Dual Screwdriving Mechanism</a></li>
+  <li><a href="#frictionslide-lock-mechanism-for-compression-fixturing" id="toc-frictionslide-lock-mechanism-for-compression-fixturing" class="nav-link" data-scroll-target="#frictionslide-lock-mechanism-for-compression-fixturing">Friction/slide Lock Mechanism for Compression Fixturing</a></li>
+  <li><a href="#torsion-spring-clip-fixturing-mechanism" id="toc-torsion-spring-clip-fixturing-mechanism" class="nav-link" data-scroll-target="#torsion-spring-clip-fixturing-mechanism">Torsion Spring Clip Fixturing Mechanism</a></li>
+  <li><a href="#eliminated-ideas" id="toc-eliminated-ideas" class="nav-link" data-scroll-target="#eliminated-ideas">Eliminated Ideas</a>
+  <ul class="collapse">
+  <li><a href="#barrel-cam-clamp" id="toc-barrel-cam-clamp" class="nav-link" data-scroll-target="#barrel-cam-clamp">Barrel Cam Clamp</a></li>
+  <li><a href="#vice-grip-clamp" id="toc-vice-grip-clamp" class="nav-link" data-scroll-target="#vice-grip-clamp">Vice Grip Clamp</a></li>
+  </ul></li>
+  <li><a href="#additional-tool-work-docking-station" id="toc-additional-tool-work-docking-station" class="nav-link" data-scroll-target="#additional-tool-work-docking-station">Additional Tool: Work Docking Station</a></li>
+  </ul></li>
+  <li><a href="#testing-and-evaluation" id="toc-testing-and-evaluation" class="nav-link" data-scroll-target="#testing-and-evaluation">Testing and Evaluation</a>
+  <ul class="collapse">
+  <li><a href="#test-plans" id="toc-test-plans" class="nav-link" data-scroll-target="#test-plans">Test Plans</a>
+  <ul class="collapse">
+  <li><a href="#test-1-minimize-cycle-time" id="toc-test-1-minimize-cycle-time" class="nav-link" data-scroll-target="#test-1-minimize-cycle-time">Test 1: Minimize cycle time</a></li>
+  <li><a href="#test-2-maximize-consistency-between-force-on-all-edges" id="toc-test-2-maximize-consistency-between-force-on-all-edges" class="nav-link" data-scroll-target="#test-2-maximize-consistency-between-force-on-all-edges">Test 2: Maximize consistency between force on all edges</a></li>
+  <li><a href="#test-3-minimize-pressure-on-user-fingers" id="toc-test-3-minimize-pressure-on-user-fingers" class="nav-link" data-scroll-target="#test-3-minimize-pressure-on-user-fingers">Test 3: Minimize pressure on user fingers</a></li>
+  <li><a href="#test-4-maximize-proximity-to-resting-positions-during-use" id="toc-test-4-maximize-proximity-to-resting-positions-during-use" class="nav-link" data-scroll-target="#test-4-maximize-proximity-to-resting-positions-during-use">Test 4: Maximize proximity to resting positions during use</a></li>
+  <li><a href="#test-5-minimize-amount-of-wear-parts" id="toc-test-5-minimize-amount-of-wear-parts" class="nav-link" data-scroll-target="#test-5-minimize-amount-of-wear-parts">Test 5: Minimize amount of wear parts</a></li>
+  <li><a href="#test-6-maximize-design-intuitiveness-for-users-with-no-engineering-background" id="toc-test-6-maximize-design-intuitiveness-for-users-with-no-engineering-background" class="nav-link" data-scroll-target="#test-6-maximize-design-intuitiveness-for-users-with-no-engineering-background">Test 6: Maximize design intuitiveness for users with no engineering background</a></li>
+  <li><a href="#test-7-minimize-wear-time-of-part" id="toc-test-7-minimize-wear-time-of-part" class="nav-link" data-scroll-target="#test-7-minimize-wear-time-of-part">Test 7: Minimize wear time of part</a></li>
+  <li><a href="#test-8-minimize-maintenance-replacing-wear-part" id="toc-test-8-minimize-maintenance-replacing-wear-part" class="nav-link" data-scroll-target="#test-8-minimize-maintenance-replacing-wear-part">Test 8: Minimize maintenance (replacing wear part)</a></li>
+  <li><a href="#metrics" id="toc-metrics" class="nav-link" data-scroll-target="#metrics">Metrics</a></li>
+  </ul></li>
+  <li><a href="#preliminary-results" id="toc-preliminary-results" class="nav-link" data-scroll-target="#preliminary-results">Preliminary Results</a></li>
+  </ul></li>
+  <li><a href="#conclusions-and-next-steps" id="toc-conclusions-and-next-steps" class="nav-link" data-scroll-target="#conclusions-and-next-steps">Conclusions and Next Steps</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">Sensor Clamping Fixture for Continuous Glucose Monitor Manufacturing</h1></header>
+
+
+<header id="title-block-header">
+
+
+</header>
+
+
+<div class="project-metadata-bar">
+<div>
+<strong>Timeline:</strong> Aug 2026 – Dec 2026
+</div>
+<div>
+<strong>Skills:</strong> SolidWorks, Mechanical Design, Prototyping, Optimization, Manufacturing, Geometric Dimensioning &amp; Tolerancing (GD&amp;T), Project Management, Technical Documentation
+</div>
+<div>
+<strong>Roles:</strong> Friction/slide Lock Design Lead, Torsion Spring Clip Design Lead (Team of 7)
+</div>
+</div>
+<p><strong>Note: In this writeup, I have excluded various images from our team’s site visit to MiniMed’s headquarters in Northridge, CA, as I am unsure if MiniMed would allow them to be shared. Our team received approval to share our specific project details online, as long as they are unrelated to the MiniMed sensor electroplating chemical recipes.</strong></p>
+<div class="columns">
+<div class="column" style="width:49%;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/printedsammy.png" class="img-fluid figure-img"></p>
+<figcaption>I lead the preliminary design of this friction/slide lock</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clippy_closed.png" class="img-fluid figure-img"></p>
+<figcaption>I lead the full design of this torsion spring clip</figcaption>
+</figure>
+</div>
+</div><div class="column" style="width:2%;">
+
+</div><div class="column" style="width:49%;">
+<p><strong>Overview of Work:</strong></p>
+<p>Contract project to reduce Continuous Glucose Monitor sensor manufacturing cycle time and improve operator ergonomics through designing and producing a new sensor electroplating fixture device.</p>
+<p>Key outcomes:</p>
+<ul>
+<li>Optimized Continuous Glucose Monitor sensor manufacturing by <strong>reducing cycle time (30+ to &lt;15 sec per fixture)</strong> &amp; improved operator ergonomics</li>
+<li><strong>Led the design of 2 new clamping mechanisms</strong> (friction/slide lock and torque spring clip) from low-resolution prototypes to fully 3D-printed fixtures ready for testing</li>
+<li>Researched suitable materials to <strong>meet ISO 7 cleanroom standards</strong> and withstand <strong>highly corrosive electroplating baths during 24/5 use</strong></li>
+<li>Presented project progress and held interactive design test sessions for 14 students, and formally <strong>executed test plans</strong> for 3 finalized designs</li>
+</ul>
+</div>
+</div>
+<section id="introduction-and-background" class="level1">
+<h1>Introduction and Background</h1>
+<p>MiniMed is a medical technology company that produces continuous glucose monitoring (CGM) devices. Their devices aim to ease the burden of diabetes on patients through automated insulin delivery. CGMs are small, wearable devices that track blood sugar levels in real time. The CGM sensor is small and flexible and inserted through the skin into the interstitial fluid surrounding the user’s cells. The sensor converts the glucose into current through chemical reactions and the data is then wirelessly transmitted to the user’s online app. The app displays sugar levels, trends, and warning alarms. Each CGM can be used for 10-14 days before the device must be replaced. The existing manufacturing process for MiniMed’s devices has room for optimization due to the manual labor involved, particularly for sensor fabrication. The team is looking to improve the electrochemical impedance spectroscopy (EIS) and electroplating processes to lower costs for MiniMed and increase accessibility for patients.</p>
+<p>One of the early steps in the sensor manufacturing process is to electroplate the sensor’s electrodes to create a base chemical layer. At this stage in the manufacturing process, the sensors are made in plates that have 48 sensors per plate [1]. During the electroplating process, the sensor plates are secured with hex nuts both manually and with a torque wrench and submerged in a chemical solution. The fixture provides a constant force that is required for the sensor plate and PCB to mate. This creates an electrical connection between the sensor plate and the fixture so that the desired metal coating can be transferred from the anode to the cathode [1]. The fixture incorporates the anode, which contains the metal that is used as the plating, and the cathode incorporates the sensor plate and the component is the part that is being plated [2]. The chemical bath allows for an electrical current to be carried between the two electrodes.</p>
+<p>After electroplating, the quality of the setup is validated through the EIS systems. The EIS takes imaginary impedance measurements by applying a phosphate buffer [2]. The setup for the EIS process is similar to electroplating in which the sensor plate needs to be secured in the fixture, is submerged in a chemical solution, and is electrically charged. A clamping bar is currently used to secure the sensor plate to the electroplating and EIS fixtures. A torque driver is used to tighten two hex nuts on the clamping bar to fasten the sensor plate to the fixture, forming an electrical connection [4]. The sensor plate needs to be manually aligned to contact pads of the sensor plate. The sensor plates are not uniformly manufactured, so the sensors are in different locations in each plate, meaning the alignment process cannot be automated easily.</p>
+<p>The electroplating process requires four recipes and the EIS process requires two recipes. Each plate is processed one side at a time; the portion of the sensor plate under the clamping bar needs to be rotated outward to complete the coating of the whole sensor plate. The next recipe cannot be coated until both sides have been submerged in the recipe. This means that the sensor plate needs to be flipped, realigned, and secured in the fixture between each recipe; the nuts need to be unscrewed, then retorqued after each recipe. This process is tedious, with operators currently unscrewing and torquing the parts 192 times for each full cycle. Since the nuts are repeatedly loosened and tightened they can wear down quickly, break or get lost easily. If the two nuts are not uniformly tightened, then the sensor plates could break or the electrical connection could fail and act as an open circuit instead.</p>
+<p>This project focuses on decreasing the cycle time needed to produce the sensors by redesigning and optimizing the clamp system. One way to improve the securing fixture and its cycle time is by removing the nuts since they are wear components that take up time to screw and unscrew between plating. It is crucial to consider the ergonomics of the design since the fixturing process is very repetitive and the sensor plates are small. When securing the clamp the operators should be able to use their entire hand if they need to push or pull; the load should be spread out through the operator’s joints. Ideally, the sensor plate can be aligned with one hand while the clamping fixture can be operated with the other hand.</p>
+<p>Furthermore, the design cannot cause any damage to the sensor plates, as this would impact the production throughput. Specifically, the design should provide a relatively constant linear force across the whole plate, enough to secure the plate firmly in place without any risk of cracking the plate.</p>
+<p>The design should aim to minimize additional costs to MiniMed through considering wear part lifetimes, components that can be easily lost, and maintenance costs. The components in the design should last as long as possible with minimal maintenance needed, and be easily used without frequent replacement.</p>
+<p>The sensor alignment on the electroplating fixture PCB cannot be modified since there are electrodes on it which the sensor must be vertically aligned with. If the sensor is not aligned with the electrodes properly, the electroplating process can fail as the sensor will not be fully plated.</p>
+<p>The team’s design must consider the physical factors of the electroplating process. There are dimensional constraints due to the robotic arm and bath size used in the electroplating process. The design’s materials must be compliant with ISO 7 cleanroom specifications and be resistant to corrosion to withstand continuous cycles in the electroplating bath without degrading.</p>
+<section id="problem-framing" class="level2">
+<h2 class="anchored" data-anchor-id="problem-framing">Problem Framing</h2>
+<p>The team came up with the following problem statement, outlining MiniMed’s requirements:</p>
+<p>The 2026-27 MiniMed Clinic Team aims to redesign MiniMed’s current fixture clamping system for sensor plates to reduce the cycle time of the electroplating and EIS sensor fabrication processes and improve the ergonomics of posture and fine motor movements for the human operator.</p>
+<p>The team defines objectives for the design as desired features or behaviors the design should aim to fulfill. These features and behaviours direct the team’s work. The design may completely or partially fulfill, or not achieve these objectives at all, but the more objectives that are fulfilled make for a better design [3].</p>
+<p>Objectives for the fixturing device include:</p>
+<ul>
+<li>Minimize cycle time</li>
+<li>Maximize consistency between force on all edges</li>
+<li>Minimize pressure on user fingers</li>
+<li>Maximize proximity to resting positions during use</li>
+<li>Maximize design intuitiveness for users with no engineering background</li>
+</ul>
+<p>The team defines constraints for the design as a restriction on the design’s characteristics. These restrictions are framed as a binary requirement, which makes it straightforward to see if any designs violate these limits. If even one limit is broken, then the design must be rejected [3].</p>
+<p>The design must meet the following constraints:</p>
+<ul>
+<li>The force applied on the sensor plate by the device must not damage the plate but hold it in place without movement</li>
+<li>Must fit within the rinse bath</li>
+<li>Must meet ISO 7 cleanroom requirements</li>
+<li>Must operate continuously 24/5</li>
+</ul>
+<p>The team defines functions for the design as an input that is transformed into an output. In other words, a function is a specific task or action that the design performs [3].</p>
+<p>The design should perform the following functions:</p>
+<ul>
+<li>Apply the holding force onto the plate perpendicularly</li>
+<li>Align the sensor plate to the zebra strips (electrically conductive rubber strips) of the electroplating fixtures</li>
+<li>Hold the setup in place during the electroplating and EIS processes</li>
+</ul>
+</section>
+</section>
+<section id="design-alternatives" class="level1">
+<h1>Design Alternatives</h1>
+<p>After researching the current clamping system, the team individually brainstormed design alternatives to improve the clamping processes. Then, the team worked in groups to narrow down to the ideas that appeared to have the most potential. These groups became formal subteams that ideated on their design alternative. In this section the ideation process and design choices are explained for each design alternative.</p>
+<p>I specifically led the design of the Friction/slide Lock and Tosrion Spring Clip designs and have written more about the ideation and design process in those sections. Feel free to skip ahead!</p>
+<section id="gear-based-dual-screwdriving-mechanism" class="level2">
+<h2 class="anchored" data-anchor-id="gear-based-dual-screwdriving-mechanism">Gear-based Dual Screwdriving Mechanism</h2>
+<p>This design alters very little from the existing process to allow for easy implementation into the current system and provide a simple design. The design is driven by a singular knob for the operator to turn using their hand, the existing torque wrench, or both depending on their preference. The torque is transferred to the existing lead screws and translated into vertical clamping motion through a gear system shown in Figure 1. The system consists of a central gear that is turned by the knob, connected to a two-part gear system on each side. The gear on each lead screw is threaded so that when the gear turns it will move up or down along the screw.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/greg_top.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 1. Top view of gear mechanism</figcaption>
+</figure>
+</div>
+<p>The gear system is contained within a sandwich-style housing that allows the upward movement of the gears to move the entire clamp upward (Figure 1).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/greg_side.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 2. Assembly of gear design showing the gear system in the housing</figcaption>
+</figure>
+</div>
+<p>The major benefit of this design is that the one knob-turning motion is capable of driving both sides of the clamp, which has potential to reduce cycle time and improve ergonomics. During regular operation, the mechanism does not leave the track of the vertical lead screws, so the sensor plate must be slid in from the front. Since the housing can be moved up, there is enough clearance available such that this constraint does not cause problems. One option to make this design achieve the prescribed clamping force is to use a torque wrench since there is a hex nub on the top of the centralized knob that is the same dimensions of a 10-32 hex nut that the current torque wrench is sized for. Operators can use the torque wrench set to the right value. Another option is to determine how many revolutions it takes to achieve the required force and create a simple procedure for the operators to follow. This would eliminate the torque wrench from the operation as a whole. Once it is moved down, the clamp mechanism compresses the sensor plate into the rubber zebra strips, which provides enough static friction to fix the plate in place. The clamping strength has been validated through vigorous shaking tests where the sensor plate stays fixed even after movements are applied that are approximately five times faster than what occurs during the electroplating or EIS processes.</p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/printedgreg_side.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 3. 3D printed gear prototype isometric view</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/printedgreg_top.png" class="img-fluid figure-img" style="width:76.0%"></p>
+<figcaption>Figure 4. 3D printed gear prototype top view</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<p>As shown in Figure 3 and Figure 4 above, the team successfully fabricated a prototype with entirely 3D printed parts. All parts were printed from PLA plastic, and generic bolts and nuts were used to hold the top and bottom housings together. In the future, a professional fabrication of this piece would require CNC milling of the housing components and the centralized knob. The team would outsource to a vendor to manufacture the gears since they are too small to be found from common supply companies such as McMaster-Carr.</p>
+</section>
+<section id="frictionslide-lock-mechanism-for-compression-fixturing" class="level2">
+<h2 class="anchored" data-anchor-id="frictionslide-lock-mechanism-for-compression-fixturing">Friction/slide Lock Mechanism for Compression Fixturing</h2>
+<p>This design alternative consists of a spring-loaded bar with a slide-lock mechanism to secure the manually aligned substrate plate to the PCB (Figure 5). The goal of this design is to reduce wear components while locking the plates in a single, intuitive motion.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/sammy_side.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 5. CAD design of the wedge bracket and force bracket</figcaption>
+</figure>
+</div>
+<p>The wear components that this design alternative eliminates are bolts and nuts. These components can easily be dropped, lost, mis-assembled, and increase cycle time. The design does introduce springs, which are a wear part but may last longer than nuts and bolts in this use case. The main components of this design include a wedge shaped sliding bracket plate, shown in Figure 6, and a force bracket plate.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/sammy_wedge.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 6. Isolated view of wedge bracket CAD design</figcaption>
+</figure>
+</div>
+<p>In the unlocked position, the wedge bracket is slid to the front of the PCB to release the bottom force plate from the PCB surface. This grants the operator freedom to insert zebra strips and provides clearance for the sensor substrate plate to be placed onto the PCB. The wedge translates horizontally which simultaneously results in downwards motion of the bottom force plate. When the wedge bracket is in its locked position, the force plate contacts the substrate plate such that the force of friction prevents rotation or translation.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/printedsammy.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 7. 3D printed friction/slide lock in clamped position</figcaption>
+</figure>
+</div>
+<p>With this design, operators simply have to slide the wedge bracket to the locked position to lock the whole setup and clamp the substrate plate in place, and slide the plate back to the unlocked position to release the substrate plate. The simplicity of the design allows for one-handed use for operators and ergonomics that don’t cause strain for the operators.</p>
+<table class="caption-top table">
+<caption>Table 1. Friction/slide lock bill of materials</caption>
+<colgroup>
+<col style="width: 18%">
+<col style="width: 14%">
+<col style="width: 24%">
+<col style="width: 17%">
+<col style="width: 14%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Description</th>
+<th>Supplier</th>
+<th>Supplier Part #</th>
+<th>Unit Price</th>
+<th>Quantity</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>316 Stainless Steel Binding Barrel (8–32 Thread Size, ⅝” Long, Packs of 1)</td>
+<td>McMaster-Carr</td>
+<td>92463A721</td>
+<td>$5.66</td>
+<td>4</td>
+<td>$22.64</td>
+</tr>
+<tr class="even">
+<td>316 Stainless Steel Slotted Flat Head Screw (8 –32 Thread Size, ½” Long)</td>
+<td>McMaster-Carr</td>
+<td>91858A194</td>
+<td>$7.31</td>
+<td>1 (Pack of 50)</td>
+<td>$7.31</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="torsion-spring-clip-fixturing-mechanism" class="level2">
+<h2 class="anchored" data-anchor-id="torsion-spring-clip-fixturing-mechanism">Torsion Spring Clip Fixturing Mechanism</h2>
+<p>This design alternative consists of a torsion-spring loaded clip to minimize the operator movement and force needed to raise and lower the clip (Figure 8). The components of the design include a torsion spring holder, the clamp/lever, four identical torsion springs, and two M6 screws. The torsion spring holder and clamp/lever include grooves for one side of the torsion spring legs to sit in. The groove depth is set so that there is enough clearance for the spring legs to sit flush within the channels at all times, accounting for the outer diameter of the torsion springs. The M6 screws serve as the axle of the system, so that the clamp/lever can rotate about the torsion spring outer diameter while still fixed to the spring holder. This design eliminates any components that can be dropped, lost, or mis-assembled, since none of the assembly is taken apart during operation.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clippy_full.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 8. SolidWorks CAD of clip fixture (excluding springs)</figcaption>
+</figure>
+</div>
+<p>To align the sensor in place or replace zebra strips, the operator would push down on the angled lever to lift the clip (Figure 9). After this, letting go of the lever forces the clip back down and clamps the sensor plate in place (Figure 10). This speeds up the alignment and fixing process through a single step. Additionally, the clamp lifts up enough for the operator to easily swap out the zebra strips.</p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clippy_open.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 9. 3D printed clip fixture in unclamped position</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clippy_closed.png" class="img-fluid figure-img" style="width:96.0%"></p>
+<figcaption>Figure 10. 3D printed clip fixture in clamped positions</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<p>Currently, the design uses four corrosion-resistant springs in parallel. This was done because through iteration, using fewer springs or springs of lower maximum torque could not get the design to pass the vigorous shaking test. The angle of the lever further contributes to the ample clamping force, while still allowing the zebra strips to be changed out easily through vertically lifting the clamp by enough height.</p>
+<p>M6 screws were used because they are readily available screws that provide minimal but ample clearance to not scratch the inner diameter of the springs while not being too small so as the springs would wobble when torque is applied or be resting at different positions. If the springs wobbled or rested at different positions, the clamping force exerted at each edge of the sensor plate would be different.</p>
+<p>The axle position is close to the center of the PCB because it uses the small screws on the side of the existing metal fixture to keep it in place. It relies on how the metal offsets stick out perpendicular to the PCB to prevent the spring holder from tilting or warping when torque is applied. Additionally, if the axle was closer to the sensor plate, it could apply a greater force on the sensor plate with the same lever angle, but this would prevent the clamp from lifting up enough to replace the zebra strips easily.</p>
+<table class="caption-top table">
+<caption>Table 2. Clip fixture bill of materials</caption>
+<colgroup>
+<col style="width: 18%">
+<col style="width: 14%">
+<col style="width: 24%">
+<col style="width: 17%">
+<col style="width: 14%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Description</th>
+<th>Supplier</th>
+<th>Supplier Part #</th>
+<th>Unit Price</th>
+<th>Quantity</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>M6 Hex Head Screw (12mm Length)</td>
+<td>McMaster-Carr</td>
+<td>92722A126</td>
+<td>$4.29</td>
+<td>2</td>
+<td>$8.58</td>
+</tr>
+<tr class="even">
+<td>Corrosion Resistant Torsion Spring</td>
+<td>McMaster-Carr</td>
+<td>9287K214</td>
+<td>$5.21</td>
+<td>4</td>
+<td>$20.84</td>
+</tr>
+<tr class="odd">
+<td>Abrasion-Resistant Polyurethane Rubber Sheet</td>
+<td>McMaster-Carr</td>
+<td>8716K61</td>
+<td>$33.84</td>
+<td>1</td>
+<td>$33.84</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="eliminated-ideas" class="level2">
+<h2 class="anchored" data-anchor-id="eliminated-ideas">Eliminated Ideas</h2>
+<section id="barrel-cam-clamp" class="level3">
+<h3 class="anchored" data-anchor-id="barrel-cam-clamp">Barrel Cam Clamp</h3>
+<p>This design alternative consists of a barrel cam that converts rotation motion into linear motion [5]. As shown in Figure 11, the design has a rotating drum (the barrel) with a continuous path machined into the circumference of the drum and a follower that sits inside the machined path [6]. The follower is the vertical rectangular prism connected to the horizontal cylinder shown in Figure 5.11, which attaches to the long horizontal bar, shown in Figure 12, that translates vertically as the drum rotates because it is constrained by the motion along the path.</p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/camprototype.png" class="img-fluid figure-img" style="width:80.0%"></p>
+<figcaption>Figure 11. Individual cam design</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/camonPCB.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 12. Connected barrel cams secured to fixture</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<p>The barrel cam design has a barrel cam on each side of the PCB fixture with the attachment point being the existing hole on the sensor plate mating with the corresponding hole on the barrel cam (Figure 12). The bar that provides linear force to the sensor plate is connected to each barrel cam, with followers resting in mirrored positions on either cam. The rotation of one barrel cam synchronously rotates the second barrel cam, which causes vertical translation of the bar, providing the linear force necessary to lock the sensor plate.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/printedCAM.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 13. 3D printed prototype at five times the size of the CAD model</figcaption>
+</figure>
+</div>
+<p>To decide whether to pursue this design alternative, the benefits, disadvantages, and relevant metrics were considered after 3D printing a prototype (Figure 13). One benefit of this design alternative is its intuitive design, since the operator can turn either cam. A simple rotation of either knob on the barrel cam results in even vertical translation of the bar that restricts the sensor plate from moving. Another advantage of this design is that the clamp always provides a linear, consistent force and does not depend on the operator’s strength. In addition, the design minimized wear parts by using a barrel cam mechanism.</p>
+<p>Despite the positives to the design, it is difficult to connect the two clamps. The two followers that are in the respective barrel cam paths experience great friction. This amount of friction hinders the vertical translation of the bar that provides linear force to the sensor plate, therefore serving as a critical failure mode for the design. In addition, it is difficult to design a locking mechanism and an extruded path to provide the appropriate clamping force for the barrel cam. Also, the knob is too small and using two fingers to move it can strain the operators’ hands over time.</p>
+<p>Weighing the advantages and disadvantages of the design, as well as design objectives such as ergonomics and cycle time reduction, the team concluded that this design is not substantially better than other design alternatives. This resulted in the team deciding to not pursue this design as a potential solution.</p>
+</section>
+<section id="vice-grip-clamp" class="level3">
+<h3 class="anchored" data-anchor-id="vice-grip-clamp">Vice Grip Clamp</h3>
+<p>The idea behind this design was to use the same mechanism that vice grip pliers have. This mechanism relies on a 4 bar linkage with a lever, a base, and two pivot bars, as depicted in Figure 14 and Figure 15. Pushing the lever down causes the pivot bar to snap into place once it gets pushed past a certain point. This action then presses the other pivot bar down over the note pad.</p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/viceunclamped.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 14. Example vice clamp in unclamped position [7]</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/viceyclamped.png" class="img-fluid figure-img" style="width:90.0%"></p>
+<figcaption>Figure 15. Example vice clamp in clamped position [7]</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<p>For this design, the team did not want all the stress to be concentrated on two points, so instead they wanted to utilize the existing clamping bar. This bar is as wide as the PCB securing piece, so to clamp the sensor plate completely down, the PCB securing piece would need to be wider, and then a pivot point would be created on the base (Figure 16).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/viceyposition.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 16. Where the pivot point would need to be added</figcaption>
+</figure>
+</div>
+<p>The team decided not to pursue this design alternative since the pivot point addition would require extensive modification to the existing setup and the design implementation could be much harder compared to the other design alternatives. Additionally, the team has other design alternatives that would work just as well with less intrusive modifications.</p>
+</section>
+</section>
+<section id="additional-tool-work-docking-station" class="level2">
+<h2 class="anchored" data-anchor-id="additional-tool-work-docking-station">Additional Tool: Work Docking Station</h2>
+<p>Aside from the different clamping designs proposed, the team recognized a space for a complementary device that could further lower cycle time and improve ergonomics when used alongside an improved clamping mechanism.</p>
+<p>A recurring challenge during assembly is reliably aligning the plate’s sensor contact pads with the PCB. This was potentially due to the contact pad being elevated higher than the table, causing the end of the plate to sag from the PCB down to the table. The team believes this could make alignment much more difficult for operators. To combat this, a ‘Docking Station’ was created for operators to use as an aid to maintain the PCB and sensor plate height constant during alignment (Figure 17).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/dockingstation.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 17. Preliminary CAD of docking station</figcaption>
+</figure>
+</div>
+<p>During use, the ‘Docking Station’ pad may be placed in front of the operator so that each PCB board can be easily slid for ease of sensor plate alignment. The bottom of the pad has frictional rubber as a feature to prevent the pad from moving around during use without being a permanent fixture. The added height of the ‘Docking Station’ ensures that the sensor plate does not fall onto the table during assembly. Since the device is free-standing, operators have the freedom to choose to utilize the ‘Docking Station’. Discussion about material selection such as aluminum or rubber was briefly mentioned, so this future research is planned to be done in the spring.</p>
+</section>
+</section>
+<section id="testing-and-evaluation" class="level1">
+<h1>Testing and Evaluation</h1>
+<section id="test-plans" class="level2">
+<h2 class="anchored" data-anchor-id="test-plans">Test Plans</h2>
+<p>The test plans outlined below were made to respond to each objective the team defined previously. To validate the test objectives before they are used with MiniMed, the team conducted preliminary test runs with a group of 3 volunteer participants with limited interaction with the MiniMed PCB sensor aligning and fixturing process. Recruiting outside testers was especially important since those who are unfamiliar with the project could offer fresh, unbiased perspectives and would be more likely to reveal usability issues that those who are familiar with design might not think of.</p>
+<p>The purpose of the preliminary test run was to check that the metrics are clear, measurable, and capable of encapsulating the performance that the design needs to be able to demonstrate to be successful. Observations from the run, including participant feedback, difficulties during use, and any ambiguity in the procedures, either with the devices themselves or the procedures and metrics, was used to revise the test plan and the design as required. Then, in the spring semester, the revised test plan and/or designs would be carried out with MiniMed operators and technicians.</p>
+<section id="test-1-minimize-cycle-time" class="level3">
+<h3 class="anchored" data-anchor-id="test-1-minimize-cycle-time">Test 1: Minimize cycle time</h3>
+<p>Equipment needed: Team prototype, user, stopwatch, sensor plate</p>
+<ol type="1">
+<li>A MiniMed team member starts the stopwatch.</li>
+<li>The user will secure and release the sensor plate. Specifically, this means:
+<ol type="a">
+<li>The user places the sensor plate into the prototype, with individual sensors aligned with the indicators on the PCB.</li>
+<li>The user secures the sensor plate in place with the team prototype.</li>
+<li>The user releases the sensor plate with the team prototype.</li>
+<li>The user takes the sensor plate out and flips it upside down (180°).</li>
+<li>The user places the upside-down sensor plate back into the prototype, again aligning the individual sensors with the indicators on the PCB.</li>
+<li>The user secures the sensor plate in place with the team prototype.</li>
+<li>The user releases the sensor plate with the team prototype.</li>
+<li>The user takes the sensor plate out of the team prototype.</li>
+</ol></li>
+<li>Stopwatch is stopped once the user is done.</li>
+<li>The time is recorded in a spreadsheet.</li>
+<li>Steps 1-4 are repeated 4 more times.</li>
+<li>Take the average of the recorded times to find the average time it takes to complete this process.</li>
+<li>Steps 1-6 are done again for the next user.</li>
+</ol>
+</section>
+<section id="test-2-maximize-consistency-between-force-on-all-edges" class="level3">
+<h3 class="anchored" data-anchor-id="test-2-maximize-consistency-between-force-on-all-edges">Test 2: Maximize consistency between force on all edges</h3>
+<p>Equipment needed: Team prototype, user, sensor plate</p>
+<p>(For preliminary testing) 1. The user will align and secure the sensor plate. 2. The user will: a. Shake it vigorously for 5 seconds. b. Attempt to move the sensor plate with their fingers (wiggling it out of its fixed position).</p>
+<p>(Testing using single-point force sensors) 1. The team will secure the sensor plate in place. 2. Document the recorded force on a spreadsheet. 3. Repeat steps 1-2 3 more times. 4. Take the average of all four trials to find the average force applied.</p>
+</section>
+<section id="test-3-minimize-pressure-on-user-fingers" class="level3">
+<h3 class="anchored" data-anchor-id="test-3-minimize-pressure-on-user-fingers">Test 3: Minimize pressure on user fingers</h3>
+<p>Equipment needed: Team prototype, user, sensor plate</p>
+<ol type="1">
+<li>The user will secure and release the sensor plate. Specifically, this means:
+<ol type="a">
+<li>The user places the sensor plate into the prototype, with individual sensors aligned with the indicators on the PCB.</li>
+<li>The user secures the sensor plate in place with the team prototype.</li>
+<li>The user releases the sensor plate with the team prototype.</li>
+<li>The user takes the sensor plate out and flips it upside down (180°).</li>
+<li>The user places the upside-down sensor plate back into the prototype, again aligning the individual sensors with the indicators on the PCB.</li>
+<li>The user secures the sensor plate in place with the team prototype.</li>
+<li>The user releases the sensor plate with the team prototype.</li>
+<li>The user takes the sensor plate out of the team prototype.</li>
+</ol></li>
+<li>The user is questioned on the following:
+<ol type="a">
+<li>Do your fingers hurt, feel uncomfortable, feel fine, or have another feeling not described?</li>
+<li>How many rounds do you think you could do before you get physically tired of doing the same motion?</li>
+</ol></li>
+</ol>
+</section>
+<section id="test-4-maximize-proximity-to-resting-positions-during-use" class="level3">
+<h3 class="anchored" data-anchor-id="test-4-maximize-proximity-to-resting-positions-during-use">Test 4: Maximize proximity to resting positions during use</h3>
+<p>Equipment needed: Team prototype, user, sensor plate, camera</p>
+<ol type="1">
+<li>A team member will start the camera to take a video of the user.</li>
+<li>The user will secure and release the sensor plate. Specifically, this means:
+<ol type="a">
+<li>The user places the sensor plate into the prototype, with individual sensors aligned with the indicators on the PCB.</li>
+<li>The user secures the sensor plate in place with the team prototype.</li>
+<li>The user releases the sensor plate with the team prototype.</li>
+<li>The user takes the sensor plate out and flips it upside down (180°).</li>
+<li>The user places the upside-down sensor plate back into the prototype, again aligning the individual sensors with the indicators on the PCB.</li>
+<li>The user secures the sensor plate in place with the team prototype.</li>
+<li>The user releases the sensor plate with the team prototype.</li>
+<li>The user takes the sensor plate out of the team prototype.</li>
+</ol></li>
+<li>Repeat Steps 1-2 two more times.</li>
+<li>The team members will analyze the videos to observe how much movement was created, and take the average of the number of movements over the three trials.</li>
+</ol>
+</section>
+<section id="test-5-minimize-amount-of-wear-parts" class="level3">
+<h3 class="anchored" data-anchor-id="test-5-minimize-amount-of-wear-parts">Test 5: Minimize amount of wear parts</h3>
+<p>Equipment needed: Team prototype</p>
+<ol type="1">
+<li>Observe each prototype and count the number of wear parts.</li>
+</ol>
+</section>
+<section id="test-6-maximize-design-intuitiveness-for-users-with-no-engineering-background" class="level3">
+<h3 class="anchored" data-anchor-id="test-6-maximize-design-intuitiveness-for-users-with-no-engineering-background">Test 6: Maximize design intuitiveness for users with no engineering background</h3>
+<p>Equipment needed: Team prototype, user, sensor plate</p>
+<ol type="1">
+<li>The user will secure and release the sensor plate. Specifically, this means:
+<ol type="a">
+<li>The user places the sensor plate into the prototype, with individual sensors aligned with the indicators on the PCB.</li>
+<li>The user secures the sensor plate in place with the team prototype.</li>
+<li>The user releases the sensor plate with the team prototype.</li>
+<li>The user takes the sensor plate out and flips it upside down (180°).</li>
+<li>The user places the upside-down sensor plate back into the prototype, again aligning the individual sensors with the indicators on the PCB.</li>
+<li>The user secures the sensor plate in place with the team prototype.</li>
+<li>The user releases the sensor plate with the team prototype.</li>
+<li>The user takes the sensor plate out of the team prototype.</li>
+</ol></li>
+<li>The user is questioned about their opinion on the following:
+<ol type="a">
+<li>How intuitive does the design feel?</li>
+<li>What mistakes do you think you made in using the design?</li>
+</ol></li>
+</ol>
+</section>
+<section id="test-7-minimize-wear-time-of-part" class="level3">
+<h3 class="anchored" data-anchor-id="test-7-minimize-wear-time-of-part">Test 7: Minimize wear time of part</h3>
+<p>Equipment needed: SolidWorks CAD of prototype</p>
+<ol type="1">
+<li>Use SolidWorks Simulation and conduct FEA stress analysis on the gear and spring parts. Ensure that the gear and spring parts have the correct material attributed to them.</li>
+<li>Take a screenshot of the stress analysis results and save them. Record the stress values that cause the part to break.</li>
+</ol>
+</section>
+<section id="test-8-minimize-maintenance-replacing-wear-part" class="level3">
+<h3 class="anchored" data-anchor-id="test-8-minimize-maintenance-replacing-wear-part">Test 8: Minimize maintenance (replacing wear part)</h3>
+<p>Equipment needed: Team prototype, user, repair tools, stopwatch, notebook</p>
+<ol type="1">
+<li>Start stopwatch. If replacing the wear part on a prototype takes multiple days, instead use a notebook to keep a tally of how many days have passed.</li>
+<li>Use the repair tools and appropriate techniques to replace the wear part on the prototype.</li>
+<li>Once the wear part is replaced, stop the stopwatch or notebook tally.</li>
+<li>Repeat Steps 1-3 two more times on the same prototype.</li>
+<li>Repeat Steps 1-4 for the next prototype.</li>
+</ol>
+</section>
+<section id="metrics" class="level3">
+<h3 class="anchored" data-anchor-id="metrics">Metrics</h3>
+<p>In addition to the test plans, the team formed metrics (shown below) to score the designs for each test. <img src="images/metrics.png" class="img-fluid" alt="Figure 18. Metrics"></p>
+</section>
+</section>
+<section id="preliminary-results" class="level2">
+<h2 class="anchored" data-anchor-id="preliminary-results">Preliminary Results</h2>
+<p>The team carried out the test plans for design intuitiveness, pressure on user fingers, and cycle time with a group of 3 students with limited interaction with the MiniMed PCB sensor aligning and fixturing process. Videos were filmed to evaluate their proximity to resting positions while using the prototypes, but these have not been fully reviewed and evaluated yet.</p>
+<p>The torsion spring clip performed the best for all three tests.</p>
+<p>For maximizing design intuitiveness, the torsion spring clip scored an average of <span class="math inline">\(4.\overline6\)</span> while the gear screwdriving mechanism averaged <span class="math inline">\(4.\overline3\)</span> and the friction/slide lock averaged 4. Two of the three users immediately started using the torsion spring clip without instruction, while one user was slightly confused what the M6 screws holding the torsion springs in place were for, and needed some instruction to get started. Afterwards, there were no issues using the torsion spring clip. For the friction/slide lock, one of the users didn’t need any instruction to use the clamp, but didn’t actually understand how it kept the sensor plate in place. The other two users needed help getting started, and commented that it was intuitive once you realised one side of the lock was thicker, but intuitiveness could be improved by having an arrow to indicate the sliding direction and reducing the visual alignment slot hole size. For the gear screwdriving mechanism, two of the three users got confused that the screwing knob could come on and off, and struggled with taking it on and off as it didn’t stay in while screwing. Additionally, the three users thought it was difficult to tell when to stop screwing, and the mechanism was often overtorqued.</p>
+<p>For minimizing pressure on user fingers, the torsion spring clip scored an average of 5 while the friction/slide lock averaged <span class="math inline">\(4.\overline3\)</span> and the gear screwdriving mechanism averaged <span class="math inline">\(4.\overline6\)</span>. For the torsion spring clip, users thought they could perform the fixturing motions over 1000 times without getting tired, and made the point that if they did get tired, the design made it really easy to fixture with different parts of the body (ie. pressing down with the palm or wrist) rather than just using their fingers. They overall thought they would get tired mentally more quickly than physically tired. The gear screwdriving mechanism did not have major issues either. Users thought the friction/slide lock produced the most pressure on their fingers, even though it was minimal. A lot of the pressure on their fingers came from pushing the lock to its maximum position and trying to readjust it further afterwards.</p>
+<p>For minimizing cycle time, the torsion spring clip took on average 14.23 seconds to secure and fixture twice, while the friction/slide lock averaged 19.73s and the gear screwdriving mechanism averaged 27.18s. In one of the gear screwdriving mechanism trials, the user failed to secure the sensor plate as the internal gears slipped and tilted the fixturing mechanism. Additionally, the team is unsure if in another trial, the user overtorqued the gear mechanism so much that it cracked the sensor plate. Note that the team does not have a formally recorded cycle time for the original fixturing device, but it takes longer than the gear screwdrivng mechanism to secure and fixture (the worst performing design in this test).</p>
+<p>Overall, the users agreed that torsion spring clip performed the best, followed by the friction/slide lock and the gear screwdriving mechanism, which lines up with the rating via metrics. Improvements to the current prototypes include: putting a rubber layer on the inside of the torsion spring clamp to increase clamping force, adding markings or linear rails to the friction/slide lock for better user intuitiveness and ensuring the bracket doesn’t slide in tilted, and modifying/fully manufacturing the gear screwdriving mechanism to minimize gear slipping and preventing overtorquing.</p>
+</section>
+</section>
+<section id="conclusions-and-next-steps" class="level1">
+<h1>Conclusions and Next Steps</h1>
+<p>The current design alternatives and test plans are in good shape for formal evaluation, but the team may consider making final modifications before testing with MiniMed operators. After testing with them, the team will downselect to one design alternative that will be further refined using operator feedback and metric evaluation. It will then be fabricated to ISO7 cleanroom standards (ie. using anodized aluminum for its minimal shedding and ability to withstand the corrosive electroplating baths) with additional testing and iteration as needed if opportunities for design improvements arise. Final testing and production line integration verification, along with producing industry-standard manufacturing deliverables (technical drawings, SolidWorks Pack and Go, Bill of Materials (BOM), process routers, and maintenance guides) will be conducted for future MiniMed reference and fabrication.</p>
+</section>
+<section id="references" class="level1">
+<h1>References</h1>
+<p>[1] M. Watkins, M. Cianchetti, and D. Albonesi, “Shared reconfigurable architectures for CMPs,” in Intl. Conf. on Field Programmable Logic and Applications (FPL `08), Heidelberg, Germany, Sept.&nbsp;2008, pp.&nbsp;299-304.</p>
+<p>[2] Q. Yang and K. Bergman, “Performance of the Data Vortex switch architecture under nonuniform and bursty traffic,” J. Lightwave Technology, vol.&nbsp;20, no. 8, pp.&nbsp;1242-1247, Aug.&nbsp;2002.</p>
+<p>[3] P. Cha, J. Rosenberg, and C. Dym, Fundamentals of Modeling and Analyzing Engineering Systems, New York: Cambridge University Press, 2000.</p>
+<p>[4] “SN7404 Hex Inverters Data Sheet,” Jan.&nbsp;2004 [Online]. Available: http://focus.ti.com/lit/ds/symlink/sn74ls04.pdf. [Accessed: August 22, 2010].</p>
+<p>[5] D DesignHub, Barrel Cam (Cylindrical Cam) Mechanism, (Sept.&nbsp;26, 2022). Accessed: Nov.&nbsp;29, 2026. [Video]. Available: https://www.youtube.com/watch?v=2uER8vyyJiQ</p>
+<p>[6] R. Dickson, “Cylindrical Cam: How It Works, Diagram &amp; Examples,” Firgelli Automations, Apr.&nbsp;29, 2026. https://www.firgelliauto.com/blogs/mechanisms/cylindrical-cam (accessed Nov.&nbsp;29, 2026).</p>
+<p>[7] Craighill, “Help us design our new desk pad! We’ve been working on this project for a few months now and thought it would be a good idea to get your input. Please drop any ideas or references below and follow along to see where we take this next.,” Facebook, n.d. [Online]. Available: https://www.facebook.com/reel/904952972551225. [Accessed: Nov.&nbsp;22, 2026].</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+/* ===== PROJECT CARDS: edit here (newest first). Each slug matches projects/<slug>/index.qmd.
+   featured = true to show on the home page (first 3 flagged are used).
+   img = path inside that project's folder, e.g. "images/cover.jpg" (leave "" for the placeholder) ===== */
+const PROJECTS=[
+ {"featured":true,"img":"images/frontside.jpeg","slug": "defusetheFSM", "t": "'Defuse the FSM' Game", "d": "Nov 2026 – Dec 2026", "cats": ["Embedded Systems & Firmware", "Circuit Design & Electronics", "Mechanical Design"], "b": "Designed and implemented a SystemVerilog and C architecture on the iCE40UP5K FPGA and STM32L432KC MCU to build a bomb defusal game, including a 2D graphics card.", "tech": ["C", "MCU (STM32)", "SPI Protocol", "Oscilloscope Debugging", "Circuit Design", "Segger Embedded Studio", "SystemVerilog", "FPGA (iCE40UP5K)", "Lattice Radiant", "Testbench"]},  
+ {"featured":true,"img":"images/printedsammy.png","slug": "miniMed", "t": "Sensor Clamping Fixture for Continuous Glucose Monitor Manufacturing", "d": "Aug 2026 – Dec 2026", "cats": ["Mechanical Design", "Manufacturing"], "b": "Designed and prototyped several sensor clamping fixtures to reduce Continuous Glucose Monitor manufacturing cycle time and improve operator ergonomics.", "tech": ["SolidWorks", "Mechanical Design", "Optimization", "Manufacturing", "Prototyping", "Geometric Dimensioning & Tolerancing (GD&T)", "Project Management", "Technical Documentation"]}, 
+ {"featured":false,"img":"images/config.jpg","slug": "spiTempSensor", "t": "SPI and UART Communication Protocols Using an MCU", "d": "Oct 2026 – Oct 2026", "cats": ["Embedded Systems & Firmware", "Circuit Design & Electronics"], "b": "Utilized SPI and UART communication protocols to interface a temperature sensor, MCU implementation, and ESP8266 webpage.", "tech": ["C", "MCU (STM32)", "SPI Protocol", "UART Protocol", "Oscilloscope Debugging", "Circuit Design", "SEGGER Embedded Studio"]},  
+ {"featured":false,"img":"images/motorControl.png","slug": "motorControl", "t": "Leveraging MCU Interrupts to Read Stepper Motor Encoders", "d": "Oct 2026 – Oct 2026", "cats": ["Embedded Systems & Firmware", "Circuit Design & Electronics"], "b": "Utilized MCU interrupts to accurately determine stepper motor speed and direction.", "tech": ["C", "MCU (STM32)", "Circuit Design", "SEGGER Embedded Studio"]},  
+ {"featured":false,"img":"images/digitalAudio.png","slug": "digitalAudio", "t": "Using an MCU to Produce Music on a Speaker", "d": "Sept 2026 – Sept 2026", "cats": ["Embedded Systems & Firmware", "Circuit Design & Electronics"], "b": "Programmed an MCU to write specific frequencies and durations to play music on a speaker.", "tech": ["C", "MCU (STM32)", "Circuit Design", "SEGGER Embedded Studio"]},
+ {"featured":false,"img":"images/keypadScanner.jpeg","slug": "keypadScanner", "t": "FPGA-Controlled Keypad Scanner", "d": "Aug 2026 – Sep 2026", "cats": ["Embedded Systems & Firmware", "Circuit Design & Electronics"], "b": "Programmed an FPGA to read a 4x4 matrix keypad and display the last two hexadecimal inputs on a dual seven-segment display. Accounted for key bounce, multi-press, and timing inconsistencies.", "tech": ["SystemVerilog", "FPGA (iCE40UP5K)", "Circuit Design", "Lattice Radiant", "Waveform Simulation", "Testbench"]},  
+ {"featured":true,"img":"images/E80Bot.png","slug": "E80Bot", "t": "Ocean Debris-Detecting Autonomous Underwater Vehicle (AUV)", "d": "Mar 2026 – May 2026", "cats": ["Robotics & Control Systems", "Circuit Design & Electronics", "Embedded Systems & Firmware", "Mechanical Design"], "b": "Developed and deployed an AUV to map metal debris distribution on the ocean floor and back-calculate debris drop locations.", "tech": ["P-Control", "Circuit Design", "Mechanical Design", "C++", "MATLAB", "I2C Protocol", "Data Analysis", "Troubleshooting", "Technical Documentation"]},
+ {"featured":false,"img":"images/radio.jpeg","slug": "crystalRadio", "t": "Crystal Radio Experiments", "d": "Feb 2026 – Mar 2026", "cats": ["Circuit Design & Electronics"], "b": "Analyzed RLC Circuits to debug Dunwoody, Pickard, and Armstrong crystal radios. Devised an innovative antenna for optimal signal reception.", "tech": ["Radio Frequency Engineering", "Software Defined Radio", "Circuit Analysis"]},
+
+ {"featured":false,"img":"images/eyes.jpg","slug": "animatronicEyes", "t": "Animatronic Eyes", "d": "Jul 2025 – Oct 2025", "cats": ["Embedded Systems & Firmware", "Mechanical Design"],"b": "Designed and programmed a set of animatronic eyes controlled by servo motors and joysticks through Arduino Uno.", "tech": ["SolidWorks", "Mechanical Design", "Prototyping", "C++", "Arduino", "Servo Control", "3D Printing"]},
+ {"featured":true,"img":"images/abyssExplorer.jpg","slug": "abyssExplorer", "t": "Abyss Explorer", "d": "Feb 2025 – May 2025", "cats": ["Mechanical Design", "Manufacturing"], "b": "Designed and manufactured a system to raise and lower sensors through a ~600ft radioactive mine shaft (shrinking to an unknown diameter) for data collection without direct human contact.", "tech": ["SolidWorks", "Mechanical Design", "Prototyping", "Manufacturing", "Geometric Dimensioning & Tolerancing (GD&T)", "Project Management", "Technical Documentation"]},
+ {"featured":false,"img":"images/hammer.jpg","slug": "hammer", "t": "Precision Manually Machined Hammer", "d": "Jan 2025 – Apr 2025", "cats": ["Mechanical Design", "Manufacturing"], "b": "Manually machined a hammer using conventional manual machining tools to specifications following technical drawings.", "tech": ["Precision Manual Machining", "Geometric Dimensioning & Tolerancing (GD&T)", "Process Planning & Documentation", "Metallurgy"]}
+];
+
+/*  {"featured":false,"img":"images/windTunnel.png","slug": "E80Fluids", "t": "Wind Tunnel Experiments and Fluid Dynamics Simulation", "d": "Feb 2026 – Mar 2026", "cats": ["Miscellaneous"], "b": "Used the principle of similitude to characterize ROV behaviour in the water through wind tunnel simulations.", "tech": ["COMSOL", "Technical Documentation"]}, 
+ {"featured":false,"img":"images/riscV.jpeg","slug": "multiCycleProcessor", "t": "Multi-cycle RISC-V Processor", "d": "Nov 2025 – Dec 2025", "cats": ["Embedded Systems & Firmware"], "b": "Designed and simulated a 32-bit multi-cycle RISC-V processor, executed RISC-V integer instructions (R, I, S, B, U, and J-Type) given to memory as machine code.", "tech": ["SystemVerilog", "Waveform Simulation", "RISC-V Architecture"]},  
+ {"featured":false,"img":"images/79bot.jpg","slug": "E79Bot", "t": "Temperature and Position Detecting Remotely Operated Vehicle (ROV)", "d": "Aug 2025 – Dec 2025", "cats": ["Robotics & Control Systems", "PCB Design & Circuit Design & Electronics", "Mechanical Design & FEA"], "b": "Developed and deployed an PID-controlled ROV to collect temperature and depth measurements underwater.", "tech": ["PID-Control", "Circuit Design", "Mechanical Design", "Data Analysis", "LabView", "Soldering", "Breadboarding", "Mathematical Modeling"]},
+ 
+
+  
+ */
+
+ /* ================================================================================ */
+/* Site-wide behavior: hero arm (IK), stat counters, experience marquee, tech chips. Each part no-ops if its elements are absent. */
+(function(){
+ const css=n=>getComputedStyle(document.body).getPropertyValue(n).trim();
+ // seamless marquee: duplicate cards once
+ const trk=document.getElementById("jobs");if(trk)trk.innerHTML+=trk.innerHTML;
+ // stat counters
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const n=+e.target.dataset.n,dec=n%1?1:0;let s=0;const id=setInterval(()=>{s+=n/30;if(s>=n){s=n;clearInterval(id)}e.target.textContent=s.toFixed(dec)},30)}));
+ document.querySelectorAll("[data-n]").forEach(el=>io.observe(el));
+ // brand: orange slash
+ document.querySelectorAll(".navbar-title").forEach(el=>{el.innerHTML=el.textContent.replace("/",'<span style="color:var(--or)">/</span>')});
+ // skills text -> bubbles on project / experience pages
+ document.querySelectorAll(".skills-val").forEach(el=>{el.innerHTML=el.textContent.split(",").map(s=>s.trim()).filter(Boolean).map(s=>`<span>${s}</span>`).join("")});
+ // project cards (home: newest 3; projects page: all, with category filters)
+ const card=p=>`<article class="pcard" data-cats="${p.cats.join("|")}"><a class="pcard-link" href="projects/${p.slug}/index.html">${p.img?`<img class="pcard-img" src="projects/${p.slug}/${p.img}" alt="${p.t}">`:`<div class="pcard-img ph-img mono">project image</div>`}<div class="pcard-body"><small class="mono">${p.d}</small><h3>${p.t}</h3><p>${p.b}</p><div class="chips">${p.tech.map(t=>`<span>${t}</span>`).join("")}</div></div></a></article>`;
+ const feat=document.getElementById("featured");if(feat)feat.innerHTML=PROJECTS.filter(p=>p.featured).slice(0,3).map(card).join("");
+ const grid=document.getElementById("grid");if(grid)grid.innerHTML=PROJECTS.map(card).join("");
+ const fb=document.getElementById("filters"),cards=[...document.querySelectorAll("#grid .pcard")];
+ if(fb&&cards.length){const cats=["All",...new Set(PROJECTS.flatMap(p=>p.cats))];
+  fb.innerHTML=cats.map(c=>`<button type="button" class="${c==="All"?"on":""}">${c}</button>`).join("");
+  fb.onclick=e=>{const b=e.target.closest("button");if(!b)return;fb.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));
+   cards.forEach(c=>c.hidden=!(b.textContent==="All"||c.dataset.cats.split("|").includes(b.textContent)))}}
+ // hero arm
+ const cv=document.getElementById("c");if(!cv)return;
+ const cx=cv.getContext("2d"),W=700,L1=230,L2=200,bx=W/2,by=W*0.82;
+ let tx=bx-120,ty=by-300,cur={x:tx,y:ty},idle=true,tm=0;
+ function pos(e){const r=cv.getBoundingClientRect(),p=e.touches?e.touches[0]:e;if(!r.width)return;tx=(p.clientX-r.left)*W/r.width;ty=(p.clientY-r.top)*W/r.height;idle=false}
+ addEventListener("mousemove",pos);cv.addEventListener("touchmove",pos,{passive:true});
+ function frame(t){
+  if(idle){tx=bx+Math.cos(t/1500)*170;ty=by-260+Math.sin(t/1100)*90}
+  cur.x+=(tx-cur.x)*.12;cur.y+=(ty-cur.y)*.12;
+  let dx=cur.x-bx,dy=cur.y-by,d=Math.hypot(dx,dy);const R=L1+L2-2,r=Math.min(d,R),mn=Math.abs(L1-L2)+4;
+  const rr=Math.max(r,mn),a=Math.atan2(dy,dx),
+  c2=Math.min(1,Math.max(-1,(rr*rr-L1*L1-L2*L2)/(2*L1*L2))),q2=-Math.acos(c2),
+  q1=a-Math.atan2(L2*Math.sin(q2),L1+L2*Math.cos(q2));
+  const jx=bx+L1*Math.cos(q1),jy=by+L1*Math.sin(q1),ex=jx+L2*Math.cos(q1+q2),ey=jy+L2*Math.sin(q1+q2);
+  cx.clearRect(0,0,W,W);
+  cx.setLineDash([6,8]);cx.strokeStyle=css("--line");cx.lineWidth=2;cx.beginPath();cx.arc(bx,by,L1+L2,Math.PI,2*Math.PI);cx.stroke();cx.setLineDash([]);
+  cx.strokeStyle=css("--bl");cx.lineWidth=1.5;cx.beginPath();cx.arc(tx,ty,10,0,7);cx.moveTo(tx-16,ty);cx.lineTo(tx+16,ty);cx.moveTo(tx,ty-16);cx.lineTo(tx,ty+16);cx.stroke();
+  cx.lineCap="round";
+  [[bx,by,jx,jy,26,"--txt"],[jx,jy,ex,ey,20,"--or"]].forEach(l=>{cx.strokeStyle=css(l[5]);cx.lineWidth=l[4];cx.beginPath();cx.moveTo(l[0],l[1]);cx.lineTo(l[2],l[3]);cx.stroke()});
+  [[bx,by,22],[jx,jy,18],[ex,ey,11]].forEach(j=>{cx.fillStyle=css("--bg");cx.strokeStyle=css("--bl");cx.lineWidth=4;cx.beginPath();cx.arc(j[0],j[1],j[2],0,7);cx.fill();cx.stroke()});
+  cx.fillStyle=css("--line");cx.fillRect(bx-60,by+22,120,14);
+  if(t-tm>80){tm=t;const D=180/Math.PI,s=(i,v)=>document.getElementById(i).textContent=v;
+   s("t1",(-q1*D).toFixed(0));s("t2",(-q2*D).toFixed(0));s("px",((ex-bx)*.5).toFixed(0));s("py",((by-ey)*.5).toFixed(0))}
+  requestAnimationFrame(frame)}
+ requestAnimationFrame(frame);
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/natalieko2024\.github\.io");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p class="footer-cta">
+Let’s build something!
+</p>
+<p><a href="https://www.linkedin.com/in/ko12nat/" target="_blank">LinkedIn</a> · <a href="https://github.com/natalieko2024" target="_blank">GitHub</a><br> <small>© 2026 Natalie Ko. All rights reserved.</small></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
