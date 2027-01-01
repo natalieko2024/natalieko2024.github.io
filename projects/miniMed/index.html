@@ -398,13 +398,13 @@ window.Quarto = {
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/printedsammy.png" class="img-fluid figure-img"></p>
-<figcaption>I lead the preliminary design of this friction/slide lock</figcaption>
+<figcaption>I led the preliminary design of this friction/slide lock</figcaption>
 </figure>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/clippy_closed.png" class="img-fluid figure-img"></p>
-<figcaption>I lead the full design of this torsion spring clip</figcaption>
+<figcaption>I led the full design of this torsion spring clip</figcaption>
 </figure>
 </div>
 </div><div class="column" style="width:2%;">
@@ -415,7 +415,7 @@ window.Quarto = {
 <p>Key outcomes:</p>
 <ul>
 <li>Optimized Continuous Glucose Monitor sensor manufacturing by <strong>reducing cycle time (30+ to &lt;15 sec per fixture)</strong> &amp; improved operator ergonomics</li>
-<li><strong>Led the design of 2 new clamping mechanisms</strong> (friction/slide lock and torque spring clip) from low-resolution prototypes to fully 3D-printed fixtures ready for testing</li>
+<li><strong>Led the design of 2 new clamping mechanisms</strong> (friction/slide lock and torsion spring clip) from low-resolution prototypes to fully 3D-printed fixtures ready for testing</li>
 <li>Researched suitable materials to <strong>meet ISO 7 cleanroom standards</strong> and withstand <strong>highly corrosive electroplating baths during 24/5 use</strong></li>
 <li>Presented project progress and held interactive design test sessions for 14 students, and formally <strong>executed test plans</strong> for 3 finalized designs</li>
 </ul>
@@ -465,7 +465,7 @@ window.Quarto = {
 <section id="design-alternatives" class="level1">
 <h1>Design Alternatives</h1>
 <p>After researching the current clamping system, the team individually brainstormed design alternatives to improve the clamping processes. Then, the team worked in groups to narrow down to the ideas that appeared to have the most potential. These groups became formal subteams that ideated on their design alternative. In this section the ideation process and design choices are explained for each design alternative.</p>
-<p>I specifically led the design of the Friction/slide Lock and Tosrion Spring Clip designs and have written more about the ideation and design process in those sections. Feel free to skip ahead!</p>
+<p>I specifically led the design of the Friction/slide Lock and Torsion Spring Clip designs and have written more about the ideation and design process in those sections. Feel free to skip ahead!</p>
 <section id="gear-based-dual-screwdriving-mechanism" class="level2">
 <h2 class="anchored" data-anchor-id="gear-based-dual-screwdriving-mechanism">Gear-based Dual Screwdriving Mechanism</h2>
 <p>This design alters very little from the existing process to allow for easy implementation into the current system and provide a simple design. The design is driven by a singular knob for the operator to turn using their hand, the existing torque wrench, or both depending on their preference. The torque is transferred to the existing lead screws and translated into vertical clamping motion through a gear system shown in Figure 1. The system consists of a central gear that is turned by the knob, connected to a two-part gear system on each side. The gear on each lead screw is threaded so that when the gear turns it will move up or down along the screw.</p>
@@ -507,7 +507,7 @@ window.Quarto = {
 </section>
 <section id="frictionslide-lock-mechanism-for-compression-fixturing" class="level2">
 <h2 class="anchored" data-anchor-id="frictionslide-lock-mechanism-for-compression-fixturing">Friction/slide Lock Mechanism for Compression Fixturing</h2>
-<p>This design alternative consists of a spring-loaded bar with a slide-lock mechanism to secure the manually aligned substrate plate to the PCB (Figure 5). The goal of this design is to reduce wear components while locking the plates in a single, intuitive motion.</p>
+<p>I led the preliminary design of this design alternative before handing it off to 3 of my teammates. This design alternative consists of a spring-loaded bar with a slide-lock mechanism to secure the manually aligned substrate plate to the PCB (Figure 5). The goal of this design is to reduce wear components while locking the plates in a single, intuitive motion.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/sammy_side.png" class="img-fluid figure-img"></p>
@@ -571,7 +571,7 @@ window.Quarto = {
 </section>
 <section id="torsion-spring-clip-fixturing-mechanism" class="level2">
 <h2 class="anchored" data-anchor-id="torsion-spring-clip-fixturing-mechanism">Torsion Spring Clip Fixturing Mechanism</h2>
-<p>This design alternative consists of a torsion-spring loaded clip to minimize the operator movement and force needed to raise and lower the clip (Figure 8). The components of the design include a torsion spring holder, the clamp/lever, four identical torsion springs, and two M6 screws. The torsion spring holder and clamp/lever include grooves for one side of the torsion spring legs to sit in. The groove depth is set so that there is enough clearance for the spring legs to sit flush within the channels at all times, accounting for the outer diameter of the torsion springs. The M6 screws serve as the axle of the system, so that the clamp/lever can rotate about the torsion spring outer diameter while still fixed to the spring holder. This design eliminates any components that can be dropped, lost, or mis-assembled, since none of the assembly is taken apart during operation.</p>
+<p>I led the work on this design alternative from start to finish. This design alternative consists of a torsion-spring loaded clip to minimize the operator movement and force needed to raise and lower the clip (Figure 8). The components of the design include a torsion spring holder, the clamp/lever, four identical torsion springs, and two M6 screws. The torsion spring holder and clamp/lever include grooves for one side of the torsion spring legs to sit in. The groove depth is set so that there is enough clearance for the spring legs to sit flush within the channels at all times, accounting for the outer diameter of the torsion springs. The M6 screws serve as the axle of the system, so that the clamp/lever can rotate about the torsion spring outer diameter while still fixed to the spring holder. This design eliminates any components that can be dropped, lost, or mis-assembled, since none of the assembly is taken apart during operation.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/clippy_full.png" class="img-fluid figure-img"></p>
@@ -897,9 +897,7 @@ window.Quarto = {
 const PROJECTS=[
  {"featured":true,"img":"images/frontside.jpeg","slug": "defusetheFSM", "t": "'Defuse the FSM' Game", "d": "Nov 2026 – Dec 2026", "cats": ["Embedded Systems & Firmware", "Circuit Design & Electronics", "Mechanical Design"], "b": "Designed and implemented a SystemVerilog and C architecture on the iCE40UP5K FPGA and STM32L432KC MCU to build a bomb defusal game, including a 2D graphics card.", "tech": ["C", "MCU (STM32)", "SPI Protocol", "Oscilloscope Debugging", "Circuit Design", "Segger Embedded Studio", "SystemVerilog", "FPGA (iCE40UP5K)", "Lattice Radiant", "Testbench"]},  
  {"featured":true,"img":"images/printedsammy.png","slug": "miniMed", "t": "Sensor Clamping Fixture for Continuous Glucose Monitor Manufacturing", "d": "Aug 2026 – Dec 2026", "cats": ["Mechanical Design", "Manufacturing"], "b": "Designed and prototyped several sensor clamping fixtures to reduce Continuous Glucose Monitor manufacturing cycle time and improve operator ergonomics.", "tech": ["SolidWorks", "Mechanical Design", "Optimization", "Manufacturing", "Prototyping", "Geometric Dimensioning & Tolerancing (GD&T)", "Project Management", "Technical Documentation"]}, 
- {"featured":false,"img":"images/config.jpg","slug": "spiTempSensor", "t": "SPI and UART Communication Protocols Using an MCU", "d": "Oct 2026 – Oct 2026", "cats": ["Embedded Systems & Firmware", "Circuit Design & Electronics"], "b": "Utilized SPI and UART communication protocols to interface a temperature sensor, MCU implementation, and ESP8266 webpage.", "tech": ["C", "MCU (STM32)", "SPI Protocol", "UART Protocol", "Oscilloscope Debugging", "Circuit Design", "SEGGER Embedded Studio"]},  
- {"featured":false,"img":"images/motorControl.png","slug": "motorControl", "t": "Leveraging MCU Interrupts to Read Stepper Motor Encoders", "d": "Oct 2026 – Oct 2026", "cats": ["Embedded Systems & Firmware", "Circuit Design & Electronics"], "b": "Utilized MCU interrupts to accurately determine stepper motor speed and direction.", "tech": ["C", "MCU (STM32)", "Circuit Design", "SEGGER Embedded Studio"]},  
- {"featured":false,"img":"images/digitalAudio.png","slug": "digitalAudio", "t": "Using an MCU to Produce Music on a Speaker", "d": "Sept 2026 – Sept 2026", "cats": ["Embedded Systems & Firmware", "Circuit Design & Electronics"], "b": "Programmed an MCU to write specific frequencies and durations to play music on a speaker.", "tech": ["C", "MCU (STM32)", "Circuit Design", "SEGGER Embedded Studio"]},
+ {"featured":false,"img":"images/config.jpg","slug": "E155labs", "t": "MCU Projects: SPI and UART Communication, ESP8266, Quadrature Encoders, Timer Audio", "d": "Sep 2026 – Oct 2026", "cats": ["Embedded Systems & Firmware", "Circuit Design & Electronics"], "b": "Programmed an FPGA to read a 4x4 matrix keypad and display the last two hexadecimal inputs on a dual seven-segment display. Accounted for key bounce, multi-press, and timing inconsistencies.", "tech": ["C", "MCU (STM32)", "SPI Protocol", "UART Protocol", "Oscilloscope Debugging", "Brushed DC Motor", "Circuit Design", "Segger Embedded Studio"]},  
  {"featured":false,"img":"images/keypadScanner.jpeg","slug": "keypadScanner", "t": "FPGA-Controlled Keypad Scanner", "d": "Aug 2026 – Sep 2026", "cats": ["Embedded Systems & Firmware", "Circuit Design & Electronics"], "b": "Programmed an FPGA to read a 4x4 matrix keypad and display the last two hexadecimal inputs on a dual seven-segment display. Accounted for key bounce, multi-press, and timing inconsistencies.", "tech": ["SystemVerilog", "FPGA (iCE40UP5K)", "Circuit Design", "Lattice Radiant", "Waveform Simulation", "Testbench"]},  
  {"featured":true,"img":"images/E80Bot.png","slug": "E80Bot", "t": "Ocean Debris-Detecting Autonomous Underwater Vehicle (AUV)", "d": "Mar 2026 – May 2026", "cats": ["Robotics & Control Systems", "Circuit Design & Electronics", "Embedded Systems & Firmware", "Mechanical Design"], "b": "Developed and deployed an AUV to map metal debris distribution on the ocean floor and back-calculate debris drop locations.", "tech": ["P-Control", "Circuit Design", "Mechanical Design", "C++", "MATLAB", "I2C Protocol", "Data Analysis", "Troubleshooting", "Technical Documentation"]},
  {"featured":false,"img":"images/radio.jpeg","slug": "crystalRadio", "t": "Crystal Radio Experiments", "d": "Feb 2026 – Mar 2026", "cats": ["Circuit Design & Electronics"], "b": "Analyzed RLC Circuits to debug Dunwoody, Pickard, and Armstrong crystal radios. Devised an innovative antenna for optimal signal reception.", "tech": ["Radio Frequency Engineering", "Software Defined Radio", "Circuit Analysis"]},
@@ -909,7 +907,13 @@ const PROJECTS=[
  {"featured":false,"img":"images/hammer.jpg","slug": "hammer", "t": "Precision Manually Machined Hammer", "d": "Jan 2025 – Apr 2025", "cats": ["Mechanical Design", "Manufacturing"], "b": "Manually machined a hammer using conventional manual machining tools to specifications following technical drawings.", "tech": ["Precision Manual Machining", "Geometric Dimensioning & Tolerancing (GD&T)", "Process Planning & Documentation", "Metallurgy"]}
 ];
 
-/*  {"featured":false,"img":"images/windTunnel.png","slug": "E80Fluids", "t": "Wind Tunnel Experiments and Fluid Dynamics Simulation", "d": "Feb 2026 – Mar 2026", "cats": ["Miscellaneous"], "b": "Used the principle of similitude to characterize ROV behaviour in the water through wind tunnel simulations.", "tech": ["COMSOL", "Technical Documentation"]}, 
+/*  
+ {"featured":false,"img":"images/config.jpg","slug": "spiTempSensor", "t": "SPI and UART Communication Protocols Using an MCU", "d": "Oct 2026 – Oct 2026", "cats": ["Embedded Systems & Firmware", "Circuit Design & Electronics"], "b": "Utilized SPI and UART communication protocols to interface a temperature sensor, MCU implementation, and ESP8266 webpage.", "tech": ["C", "MCU (STM32)", "SPI Protocol", "UART Protocol", "Oscilloscope Debugging", "Circuit Design", "SEGGER Embedded Studio"]},  
+ {"featured":false,"img":"images/motorControl.png","slug": "motorControl", "t": "Leveraging MCU Interrupts to Read Brushed DC Motor Quadrature Encoders", "d": "Oct 2026 – Oct 2026", "cats": ["Embedded Systems & Firmware", "Circuit Design & Electronics"], "b": "Utilized MCU interrupts to accurately determine stepper motor speed and direction.", "tech": ["C", "MCU (STM32)", "Circuit Design", "SEGGER Embedded Studio"]},  
+ {"featured":false,"img":"images/digitalAudio.png","slug": "digitalAudio", "t": "Using an MCU to Produce Music on a Speaker", "d": "Sept 2026 – Sept 2026", "cats": ["Embedded Systems & Firmware", "Circuit Design & Electronics"], "b": "Programmed an MCU to write specific frequencies and durations to play music on a speaker.", "tech": ["C", "MCU (STM32)", "Circuit Design", "SEGGER Embedded Studio"]},
+
+
+{"featured":false,"img":"images/windTunnel.png","slug": "E80Fluids", "t": "Wind Tunnel Experiments and Fluid Dynamics Simulation", "d": "Feb 2026 – Mar 2026", "cats": ["Miscellaneous"], "b": "Used the principle of similitude to characterize ROV behaviour in the water through wind tunnel simulations.", "tech": ["COMSOL", "Technical Documentation"]}, 
  {"featured":false,"img":"images/riscV.jpeg","slug": "multiCycleProcessor", "t": "Multi-cycle RISC-V Processor", "d": "Nov 2025 – Dec 2025", "cats": ["Embedded Systems & Firmware"], "b": "Designed and simulated a 32-bit multi-cycle RISC-V processor, executed RISC-V integer instructions (R, I, S, B, U, and J-Type) given to memory as machine code.", "tech": ["SystemVerilog", "Waveform Simulation", "RISC-V Architecture"]},  
  {"featured":false,"img":"images/79bot.jpg","slug": "E79Bot", "t": "Temperature and Position Detecting Remotely Operated Vehicle (ROV)", "d": "Aug 2025 – Dec 2025", "cats": ["Robotics & Control Systems", "PCB Design & Circuit Design & Electronics", "Mechanical Design & FEA"], "b": "Developed and deployed an PID-controlled ROV to collect temperature and depth measurements underwater.", "tech": ["PID-Control", "Circuit Design", "Mechanical Design", "Data Analysis", "LabView", "Soldering", "Breadboarding", "Mathematical Modeling"]},
  
