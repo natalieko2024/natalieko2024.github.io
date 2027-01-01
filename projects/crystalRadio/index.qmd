@@ -1,6 +1,6 @@
 ---
 title: "Crystal Radio Experiments"
-date-range: "Feb 2025 – Mar 2026"
+date-range: "Feb 2026 – Mar 2026"
 description: "Analyzed RLC Circuits to debug Dunwoody, Pickard, and Armstrong crystal radios. Devised an innovative antenna for optimal signal reception."
 title-block-style: none
 subtitle: ""
@@ -82,11 +82,11 @@ For the ground, the guides I read recommended connecting a wire to a cold water 
 
 # Hearing AM Radio
 
-My professor had also provided several crystal earphones to use. Upon further research, I discovered that the earphones had an extremely high impedance, which allowed them to function as sensitive detectors for the radio signals. However, even with the correct circuit (and a working antenna, as described later), I couldn't hear anything out of the earphones. My circuits already had a load resistor across the terminals of the earphone, do the detector diode wasn't missing any DC path for the detector diode. I also took some online suggestions to tap the earphone on a hard surface, which could help realign the piezoelectric material and thin metal disc inside that vibrates to create the sound waves. This didn't work either, and when I squeezed the outer casing, I heard a crackling sound, which meant the inner electrical contacts had likely broken. From this, I concluded the crystal earphones were unusable.
+My professor had also provided several crystal earphones to use. Upon further research, I discovered that the earphones had an extremely high impedance, which allowed them to function as sensitive detectors for the radio signals. However, even with the correct circuit (and a working antenna, as described later), I couldn't hear anything out of the earphones. My circuits already had a load resistor across the terminals of the earphone, so the detector diode had a DC path for the detector diode. I also took some online suggestions to tap the earphone on a hard surface, which could help realign the piezoelectric material and thin metal disc inside that vibrates to create the sound waves. This didn't work either, and when I squeezed the outer casing, I heard a crackling sound, which meant the inner electrical contacts had likely broken. From this, I concluded the crystal earphones were unusable.
 
 As an alternative, I found a high-impedance speaker that I wired up to the circuits to use.
 
-Here's two video hearing some local radio stations at around 600-640kHz using the Dunwoody Crystal Radio. I was surprised by how clear the sound was!
+Here are two videos hearing some local radio stations at around 600-640kHz using the Dunwoody Crystal Radio. I was surprised by how clear the sound was!
 
 ::: {layout-ncol=2}
 {{< video https://youtu.be/GzzDK9j3i3Y >}}
@@ -98,7 +98,7 @@ To find the frequency of the signal, since we were outdoors and I did not have a
 
 # Taking Things Further: Hearing Signals from Overseas
 
-While investigating these radios, I read about hearing different signals during the day versus at night because solar radiation changes the structure of the ionosphere, so at night, medium and shortwave signals can travel farther. With this in mind, I connected the inductors from the Pickard and Dunwoody radios in parallel to decrease the total inductance and make the circuit have a lower resonant frequency. This made the overall circuit able to accept the original mediumwave as well as some shortwave signals.
+While investigating these radios, I read about hearing different signals during the day versus at night because solar radiation changes the structure of the ionosphere, so at night, medium and shortwave signals can travel farther. With this in mind, I connected the inductors from the Pickard and Dunwoody radios in parallel to decrease the total inductance and make the circuit have a higher resonant frequency. This made the overall circuit able to accept the original mediumwave as well as some shortwave signals.
 
 Here's a video of us hearing a radio station (likely from China) at around 2.4MHz using the modified circuit. 
 

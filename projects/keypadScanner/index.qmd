@@ -66,7 +66,7 @@ To do this, I created two submodules that were linked by a top-level module. The
 
 One submodule controlled a counter that would "step down" the 24MHz HSOSC clock to a 2.4Hz clock. It did this by counting HSOSC rising edges until some maximum value, then inverting whatever output it generated previously. Since I set up the HSOSC to have an output frequency of 24MHz and the target frequency was 2.4Hz, I divided these to get the delay count (how many clock ticks of the 24MHz clock needed to count up to to equal one 2.4Hz clock tick).
 
-$\frac{24MHz}{2.4Hz} = \frac{24 \times 10^7 Hz}{2.4 Hz} = 10^7$
+$\frac{24MHz}{2.4Hz} = \frac{2.4 \times 10^7 Hz}{2.4 Hz} = 10^7$
 
 Each clock cycle has a high and low state that are equal in length, and the oscillating LED should turn on when the clock is high. This means the LED should toggle twice each cycle.
 
@@ -106,7 +106,7 @@ $$
 \begin{aligned}
 V&=IR\\
 V_s-V_{fw}&=I_{max}R_{min}\\
-3.3-2&=0.005R_{min}\\
+3.3-2&=0.02R_{min}\\
 R_{min}&=65\Omega
 \end{aligned}
 $$
@@ -121,7 +121,7 @@ The source code for the part of the project can be found in the associated [GitH
 
 ![Figure 1. Block Diagram of the Top-Level Module](images/lab1blockdiagram.jpg)
 
-The block diagram in Figure 3 shows the overall architecture of the design. The top-level module lab1_nk includes three submodules: the high-speed oscillator (HSOSC), the counter module (freqconverter), and the 7-segment display module (switch_7seg). The top-level module also contains an XOR gate and an AND gate which determine the combinational logic of the two on-board LEDs.
+The block diagram in Figure 1 shows the overall architecture of the design. The top-level module lab1_nk includes three submodules: the high-speed oscillator (HSOSC), the counter module (freqconverter), and the 7-segment display module (switch_7seg). The top-level module also contains an XOR gate and an AND gate which determine the combinational logic of the two on-board LEDs.
 
 ### Circuit Schematic
 
@@ -147,7 +147,7 @@ Figure 3 shows a screenshot of the QuestaSim simulation waveforms for my 7-segme
 ![Figure 4. 7-segment submodule testbench outputs](images/lab1testbench-7seg.png)
 :::
 
-Figure 5 shows a screenshot of the QuestaSim simulation waveforms for my counter submodule testbench. Note that since in my testbench I updated the MAX parameter to 10, so the clock signal conversion does not line up with 24MHz stepped down to 2.4Hz but instead 24MHz to 2.4MHz. The stepped-down output clock signal was high and low for the correct interval of time, even after a reset at an irregular time interval. When enable was pulled high, it functioned regularly as a counter (see first 2.5 clock signals), but when it was pulled low, the counter kept its currrent value of high until the reset was toggled again, resetting the counter to 0. This behaviour was also confirmed by my automatic testbench.
+Figure 5 shows a screenshot of the QuestaSim simulation waveforms for my counter submodule testbench. Note that since in my testbench I updated the MAX parameter to 10, so the clock signal conversion does not line up with 24MHz stepped down to 2.4Hz but instead 24MHz to 2.4MHz. The stepped-down output clock signal was high and low for the correct interval of time, even after a reset at an irregular time interval. When enable was pulled high, it functioned regularly as a counter (see first 2.5 clock signals), but when it was pulled low, the counter kept its current value of high until the reset was toggled again, resetting the counter to 0. This behaviour was also confirmed by my automatic testbench.
 
 ::: {.callout-note collapse="true"}
 ## Click to view counter submodule simulation waveforms

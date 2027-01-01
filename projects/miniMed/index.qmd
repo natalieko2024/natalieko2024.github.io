@@ -23,9 +23,9 @@ roles: "Friction/slide Lock Design Lead, Torsion Spring Clip Design Lead (Team o
 :::{.columns}
 ::: {.column width="49%"}
 
-![I lead the preliminary design of this friction/slide lock](images/printedsammy.png)
+![I led the preliminary design of this friction/slide lock](images/printedsammy.png)
 
-![I lead the full design of this torsion spring clip](images/clippy_closed.png)
+![I led the full design of this torsion spring clip](images/clippy_closed.png)
 
 :::
 
@@ -40,7 +40,7 @@ Contract project to reduce Continuous Glucose Monitor sensor manufacturing cycle
 Key outcomes:
 
 - Optimized Continuous Glucose Monitor sensor manufacturing by **reducing cycle time (30+ to &lt;15 sec per fixture)** & improved operator ergonomics
-- **Led the design of 2 new clamping mechanisms** (friction/slide lock and torque spring clip) from low-resolution prototypes to fully 3D-printed fixtures ready for testing
+- **Led the design of 2 new clamping mechanisms** (friction/slide lock and torsion spring clip) from low-resolution prototypes to fully 3D-printed fixtures ready for testing
 - Researched suitable materials to **meet ISO 7 cleanroom standards** and withstand **highly corrosive electroplating baths during 24/5 use**
 - Presented project progress and held interactive design test sessions for 14 students, and formally **executed test plans** for 3 finalized designs
 
@@ -101,7 +101,7 @@ The design should perform the following functions:
 # Design Alternatives
 After researching the current clamping system, the team individually brainstormed design alternatives to improve the clamping processes. Then, the team worked in groups to narrow down to the ideas that appeared to have the most potential. These groups became formal subteams that ideated on their design alternative. In this section the ideation process and design choices are explained for each design alternative.
 
-I specifically led the design of the Friction/slide Lock and Tosrion Spring Clip designs and have written more about the ideation and design process in those sections. Feel free to skip ahead!
+I specifically led the design of the Friction/slide Lock and Torsion Spring Clip designs and have written more about the ideation and design process in those sections. Feel free to skip ahead!
 
 ## Gear-based Dual Screwdriving Mechanism
 

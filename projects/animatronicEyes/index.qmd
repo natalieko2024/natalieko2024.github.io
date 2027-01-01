@@ -38,7 +38,7 @@ Key outcomes:
 
 - **Designed the mechanical assembly in SolidWorks**, accounting for rotational origins and pivot points
 - **Rapid prototyped with FDM 3D printed components**
-- **Added appropriate tolerances to mounting slots and holes** to ensure printed system compatability
+- **Added appropriate tolerances to mounting slots and holes** to ensure printed system compatibility
 - **Programmed servo control and joystick mappings in C++** for Arduino Uno deployment
 
 :::
@@ -46,7 +46,7 @@ Key outcomes:
 
 # Introduction and Background
 
-I've always been fascinated by animatronics and mechatronic design. I decided to get started on developing these skills on my own through designing some controllable animatronic eyes with my two friends. These would later be integrated into my Halloween costume where I made a moving Glamrock Freddy head (from the Five Nights at Freddy franchise).
+I've always been fascinated by animatronics and mechatronic design. I decided to get started on developing these skills on my own through designing some controllable animatronic eyes with my two friends. These would later be integrated into my Halloween costume where I made a moving Glamrock Freddy head (from the Five Nights at Freddy's franchise).
 
 # Mechanical Design
 
@@ -85,9 +85,9 @@ Here's a video of my initial working CAD assembly:
 
 # Servo Control and Arduino
 
-I used an Arduino Uno for this project. Why? Because it was readily available, and I didn't feel like breadboarding. None of the components I used required additional components like resistors, capacitors etc, so it was easier to directly connect everything to the Uno through jumpers. Also, none of my software was particularly heavy, so the Uno was sufficient.
+I used an Arduino Uno for this project because the servo driver and joysticks could be directly connected to it. None of the components I used required additional components like resistors, capacitors etc, so it was easier to directly connect everything to the Uno through jumpers. Also, none of my software was particularly heavy, so the Uno was sufficient.
 
-I used Adafruit's PWM servo driver to control the eye motion. After using analogRead to read the joystick X and Y outputs, the values were mapped to appropriate servo positions based on the minimum and maximum rotation 0° and 180°. The button press enabled the blinking motion without any mapping: the servo positions were immediately writte.
+I used Adafruit's PWM servo driver to control the eye motion. After using analogRead to read the joystick X and Y outputs, the values were mapped to appropriate servo positions based on the minimum and maximum rotation 0° and 180°. The button press enabled the blinking motion without any mapping: the servo positions were immediately written.
 
 Here are videos showcasing me testing the eye positions and the blinking:
 
@@ -103,7 +103,7 @@ The eyes worked for all joystick-mapped left/right and up/down behaviour.
 
 {{< video https://youtu.be/yQmyn-5CIA0 >}}
 
-I later integrated them into a 3D printed Glamrock Freddy head. Note: when I initially fixed them in, one of the eyelids became detatched (as in the video below). This was later fixed.
+I later integrated them into a 3D printed Glamrock Freddy head. Note: when I initially fixed them in, one of the eyelids became detached (as in the video below). This was later fixed.
 
 {{< video https://youtube.com/watch?v=tEQ7JAUmWRE?feature=share >}}
 

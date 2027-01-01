@@ -1,5 +1,5 @@
 ---
-title: "CAD Lab Teaching Assistant / Lab Improver / On-Call Grader & Tutor"
+title: "CAD Lab Teaching Assistant & Curriculum Developer"
 subtitle: "Paid On-Campus Job(s), Intro to Engineering Design/Manufacturing, Harvey Mudd College"
 date-range: "Aug 2025 - Present"
 skills: "Teaching, SolidWorks, Technical Drawings, Software Troubleshooting, Design for Manufacturing, Advanced Assemblies, Finite Element Analysis"

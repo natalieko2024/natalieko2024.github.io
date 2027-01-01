@@ -64,7 +64,7 @@ This revised problem statement concisely defines the project scope and eliminate
 "The client is trying to explore an old mine site. However, the interior of the mine is hostile to human entry. The main section of the mine can only be accessed through a narrow ventilation shaft that gets smaller during descent from 24 inches to an unknown diameter. The client needs a way to lower a variety of sensors, cameras, and lights into the mine’s interior through the shaft to determine the inside nature of the cave and its environmental conditions while monitoring their depth in real time, as well as retrieve them without damage."
 
 ## Functions
-Functions are capabilities that the design must perform to meet the client's needs. The following are the constraints for the design:
+Functions are capabilities that the design must perform to meet the client's needs. The following are the functions for the design:
 
 - Raise and lower a platform
 - Support the lowering mechanism and payload
