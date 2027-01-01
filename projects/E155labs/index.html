@@ -519,25 +519,25 @@ window.Quarto = {
 </section>
 <section id="design-and-testing-methodology-1" class="level2">
 <h2 class="anchored" data-anchor-id="design-and-testing-methodology-1">Design and Testing Methodology</h2>
-<p>The brushed DC motor has two quadrature encoders with one hall effect sensor each. The sensors are 90° out of phase. To design this implementation, two interrupts were configured to activate at the rising and falling edge of each sensor input. Figure 1 shows a flow chart of the main program and its communications with the interrupt handlers.</p>
+<p>The brushed DC motor has two quadrature encoders with one hall effect sensor each. The sensors are 90° out of phase. To design this implementation, two interrupts were configured to activate at the rising and falling edge of each sensor input. Figure 5 shows a flow chart of the main program and its communications with the interrupt handlers.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/lab5flowchart.jpeg" class="img-fluid figure-img"></p>
-<figcaption><strong>Figure 1. Flow chart of the implementation</strong></figcaption>
+<figcaption><strong>Figure 5. Flow chart of the implementation</strong></figcaption>
 </figure>
 </div>
-<p>Using the collected pin readings, I derived the direction of the motor spin within each interrupt. This was done to maximize the accuracy of the direction at any point in time. The direction derivation logic is shown in Figure 2.</p>
+<p>Using the collected pin readings, I derived the direction of the motor spin within each interrupt. This was done to maximize the accuracy of the direction at any point in time. The direction derivation logic is shown in Figure 6.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/lab5directioncalc.jpeg" class="img-fluid figure-img"></p>
-<figcaption><strong>Figure 2. Motor direction logic</strong></figcaption>
+<figcaption><strong>Figure 6. Motor direction logic</strong></figcaption>
 </figure>
 </div>
-<p>During each interrupt, I also incremented a count. Since the motor has 408 pulses per revolution, our counter reaches 4*408 every time the motor completes one revolution. I calculated the speed (in revolutions per second) as shown in Figure 3.</p>
+<p>During each interrupt, I also incremented a count. Since the motor has 408 pulses per revolution, our counter reaches 4*408 every time the motor completes one revolution. I calculated the speed (in revolutions per second) as shown in Figure 7.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/lab5speedcalc.jpeg" class="img-fluid figure-img"></p>
-<figcaption><strong>Figure 3. Motor speed calculation</strong></figcaption>
+<figcaption><strong>Figure 7. Motor speed calculation</strong></figcaption>
 </figure>
 </div>
 <p>I also used a timer to print out the speed and direction at 1Hz. I configured the timer internal clock to run at 10kHz, and when the timer count reached 10000, the speed and direction would print, and then the speed count and print count would both be reset.</p>
@@ -552,10 +552,10 @@ window.Quarto = {
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/lab5schematic.png" class="img-fluid figure-img"></p>
-<figcaption><strong>Figure 4. Schematic of all circuit components outside the PCB</strong></figcaption>
+<figcaption><strong>Figure 8. Schematic of all circuit components outside the PCB</strong></figcaption>
 </figure>
 </div>
-<p>The schematic in Figure 4 shows the physical circuit connections outside the PCB. The encoder sensor pins and power pins were connected to the board, while the motor power terminals were connected directly to a voltage source.</p>
+<p>The schematic in Figure 8 shows the physical circuit connections outside the PCB. The encoder sensor pins and power pins were connected to the board, while the motor power terminals were connected directly to a voltage source.</p>
 </section>
 </section>
 <section id="results-and-discussion-1" class="level2">
@@ -625,10 +625,10 @@ ARR&amp;=\frac{f_{CK\_PSC}}{pitch * (PSC[15:0]+1)}-1\\
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/lab4schematic.jpg" class="img-fluid figure-img"></p>
-<figcaption><strong>Figure 1. Schematic of all circuit components outside the PCB</strong></figcaption>
+<figcaption><strong>Figure 9. Schematic of all circuit components outside the PCB</strong></figcaption>
 </figure>
 </div>
-<p>The schematic in Figure 1 shows the physical circuit connections outside the PCB. Since the GPIO pins didn’t generate enough current to play music directly to the speaker, I wired the LM386 audio amplifier between the pin and the speaker to drive each note with a gain of 20. I also added a potentiometer to control the volume of the sound.</p>
+<p>The schematic in Figure 9 shows the physical circuit connections outside the PCB. Since the GPIO pins didn’t generate enough current to play music directly to the speaker, I wired the LM386 audio amplifier between the pin and the speaker to drive each note with a gain of 20. I also added a potentiometer to control the volume of the sound.</p>
 </section>
 </section>
 <section id="results-and-discussion-2" class="level2">
@@ -639,10 +639,10 @@ ARR&amp;=\frac{f_{CK\_PSC}}{pitch * (PSC[15:0]+1)}-1\\
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/lab4table.png" class="img-fluid figure-img"></p>
-<figcaption><strong>Figure 2. Intended and actual output pitches</strong></figcaption>
+<figcaption><strong>Figure 10. Intended and actual output pitches</strong></figcaption>
 </figure>
 </div>
-<p>To confirm my design could play all notes in Für Elise accurately, I calculated the percent difference between the intended frequency and the output frequency. As shown in Figure 2, all the pitches, and 220Hz and 1000Hz are under 1% difference.</p>
+<p>To confirm my design could play all notes in Für Elise accurately, I calculated the percent difference between the intended frequency and the output frequency. As shown in Figure 10, all the pitches, and 220Hz and 1000Hz are under 1% difference.</p>
 </section>
 <section id="hardware-deployment-2" class="level3">
 <h3 class="anchored" data-anchor-id="hardware-deployment-2">Hardware Deployment</h3>
